@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-14T17:57:31+00:00",
+ "generatedAt": "2026-11-15T06:45:02+00:00",
  "season": 2025,
  "weeksLoaded": [
   1,
@@ -130578,11 +130578,11 @@
   "bySeason": {
    "live": {
     "2026": {
-     "games": 1645,
-     "accuracy": 0.7921,
-     "logloss": 0.4511,
-     "brier": 0.1462,
-     "meanMarginError": 16.01
+     "games": 1701,
+     "accuracy": 0.7889,
+     "logloss": 0.4528,
+     "brier": 0.1469,
+     "meanMarginError": 15.94
     }
    },
    "backtest": {
@@ -130611,11 +130611,11 @@
   },
   "overall": {
    "live": {
-    "games": 1645,
-    "accuracy": 0.7921,
-    "logloss": 0.4511,
-    "brier": 0.1462,
-    "meanMarginError": 16.01
+    "games": 1701,
+    "accuracy": 0.7889,
+    "logloss": 0.4528,
+    "brier": 0.1469,
+    "meanMarginError": 15.94
    },
    "backtest": {
     "games": 13751,
@@ -130661,33 +130661,33 @@
    "live": {
     "0.5": {
      "predicted": 0.5,
-     "actual": 0.4887,
-     "n": 133
+     "actual": 0.4779,
+     "n": 136
     },
     "0.6": {
      "predicted": 0.6,
-     "actual": 0.6678,
-     "n": 286
+     "actual": 0.6532,
+     "n": 297
     },
     "0.7": {
      "predicted": 0.7,
-     "actual": 0.7397,
-     "n": 315
+     "actual": 0.7416,
+     "n": 329
     },
     "0.8": {
      "predicted": 0.8,
-     "actual": 0.8248,
-     "n": 331
+     "actual": 0.8246,
+     "n": 342
     },
     "0.9": {
      "predicted": 0.9,
-     "actual": 0.918,
-     "n": 378
+     "actual": 0.9175,
+     "n": 388
     },
     "1.0": {
      "predicted": 1.0,
-     "actual": 0.9653,
-     "n": 202
+     "actual": 0.9665,
+     "n": 209
     }
    }
   }
@@ -130696,29 +130696,29 @@
   "source": "fantastic50",
   "sourceName": "Drew Pasteur's Ohio Fantastic 50",
   "sourceUrl": "https://www.fantastic50.net/",
-  "sharedGames": 1123,
+  "sharedGames": 1175,
   "ours": {
-   "accuracy": 0.7934,
-   "logloss": 0.4528,
-   "meanMarginError": 16.19
+   "accuracy": 0.7898,
+   "logloss": 0.4544,
+   "meanMarginError": 16.07
   },
   "theirs": {
-   "accuracy": 0.8175,
-   "logloss": 0.4084,
-   "meanMarginError": 13.33
+   "accuracy": 0.8145,
+   "logloss": 0.411,
+   "meanMarginError": 13.23
   },
   "disagreements": {
-   "weWereRight": 45,
-   "theyWereRight": 72,
-   "bothRight": 846,
-   "bothWrong": 160
+   "weWereRight": 48,
+   "theyWereRight": 77,
+   "bothRight": 880,
+   "bothWrong": 170
   },
-  "accuracyGap": -0.024,
-  "accuracyGapSE": 0.0096,
-  "accuracyPValue": 0.0159,
+  "accuracyGap": -0.0247,
+  "accuracyGapSE": 0.0095,
+  "accuracyPValue": 0.012,
   "accuracyVerdict": "leaning",
-  "loglossGap": 0.0444,
-  "loglossGapSE": 0.0114,
+  "loglossGap": 0.0434,
+  "loglossGapSE": 0.0111,
   "loglossVerdict": "clear"
  },
  "trendCols": "w=throughWeek rating=Alex Points odds=playoff odds"
