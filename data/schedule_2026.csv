@@ -13,18 +13,10 @@ week,date,time,away,home,neutral,away_state,home_state
 12,2026-11-06,6:30pm,The Hun School (Princeton),U.S. Military Academy Prep (West Point),0,NJ,NY
 12,2026-11-07,1pm,Concordia Prep (Towson),Long Island Lutheran (Brookville),0,MD,NY
 13,2026-11-14,11am,Huron Heights (Newmarket),Long Island Lutheran (Brookville),0,ON,NY
-15,2026-11-27,7pm,St Edward (Lakewood),Pickerington North (Pickerington),1,,
-15,2026-11-27,7pm,Springfield (Springfield),Princeton (Cincinnati),1,,
-15,2026-11-27,7pm,Nordonia (Macedonia),Bishop Watterson (Columbus),1,,
-15,2026-11-27,7pm,Central Catholic (Toledo),Anderson (Cincinnati),1,,
-15,2026-11-27,7pm,Ursuline (Youngstown),Steubenville (Steubenville),1,,
-15,2026-11-27,7pm,Wapakoneta (Wapakoneta),Tippecanoe (Tipp City),1,,
-15,2026-11-27,7pm,Indian Valley (Gnadenhutten),West Branch (Beloit),1,,
-15,2026-11-27,7pm,Shelby (Shelby),Urbana (Urbana),1,,
-15,2026-11-27,7pm,Perry (Perry),Archbold (Archbold),1,,
-15,2026-11-27,7pm,Waynesville (Waynesville),Ironton (Ironton),1,,
-15,2026-11-27,7pm,Garaway (Sugarcreek),South Range (Canfield),1,,
-15,2026-11-27,7pm,St Henry (St Henry),Liberty Center (Liberty Center),1,,
-15,2026-11-27,7pm,Cuyahoga Heights (Cuyahoga Heights),Danville (Danville),1,,
-15,2026-11-27,7pm,Hopewell-Loudon (Bascom),Marion Local (Maria Stein),1,,
-15,2026-11-26,10am,Loyola / Blakefield (Towson),Calvert Hall (Towson),0,MD,MD
+16,2026-12-04,7:30pm,Princeton (Cincinnati),St Edward (Lakewood),1,,
+16,2026-12-03,7pm,Bishop Watterson (Columbus),Anderson (Cincinnati),1,,
+16,2026-12-04,3pm,Tippecanoe (Tipp City),Ursuline (Youngstown),1,,
+16,2026-12-05,7:30pm,Indian Valley (Gnadenhutten),Shelby (Shelby),1,,
+16,2026-12-04,10:30am,Perry (Perry),Ironton (Ironton),1,,
+16,2026-12-05,3pm,South Range (Canfield),Liberty Center (Liberty Center),1,,
+16,2026-12-05,10:30am,Marion Local (Maria Stein),Danville (Danville),1,,
