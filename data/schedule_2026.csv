@@ -13,10 +13,15 @@ week,date,time,away,home,neutral,away_state,home_state
 12,2026-11-06,6:30pm,The Hun School (Princeton),U.S. Military Academy Prep (West Point),0,NJ,NY
 12,2026-11-07,1pm,Concordia Prep (Towson),Long Island Lutheran (Brookville),0,MD,NY
 13,2026-11-14,11am,Huron Heights (Newmarket),Long Island Lutheran (Brookville),0,ON,NY
-16,2026-12-04,7:30pm,Princeton (Cincinnati),St Edward (Lakewood),1,,
-16,2026-12-03,7pm,Bishop Watterson (Columbus),Anderson (Cincinnati),1,,
-16,2026-12-04,3pm,Tippecanoe (Tipp City),Ursuline (Youngstown),1,,
 16,2026-12-05,7:30pm,Indian Valley (Gnadenhutten),Shelby (Shelby),1,,
-16,2026-12-04,10:30am,Perry (Perry),Ironton (Ironton),1,,
 16,2026-12-05,3pm,South Range (Canfield),Liberty Center (Liberty Center),1,,
-16,2026-12-05,10:30am,Marion Local (Maria Stein),Danville (Danville),1,,
+16,2026-12-05,7pm,Bluefield,Frankfort (Ridgeley),1,WV,WV
+16,2026-12-05,12pm,Pendleton County,Tug Valley (Williamson),1,WV,WV
+16,2026-12-05,12pm,Lexington Catholic (Lexington),Christian Academy-Louisville (Louisville),1,KY,KY
+16,2026-12-05,8pm,Owensboro (Owensboro),Pulaski County,1,KY,KY
+16,2026-12-05,4pm,Trinity (Louisville),DuPont Manual,1,KY,KY
+16,2026-12-05,1pm,Bishop McDevitt (Harrisburg),Central Catholic (Pittsburgh),1,PA,PA
+16,2026-12-05,1pm,Farrell (Farrell),Bishop Canevin,1,PA,PA
+16,2026-12-05,1pm,Westinghouse (Pittsburgh),Dunmore,1,PA,PA
+16,2026-12-05,6pm,Hickory (Hermitage),Hopewell,1,PA,PA
+16,2026-12-11,7pm,Imhotep Charter (Philadelphia),Pine-Richland (Gibsonia),1,PA,PA

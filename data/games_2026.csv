@@ -416,6 +416,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 2,2026-08-27,Weir (Weirton),0,Oak Glen (New Cumberland),35,0,WV,WV
 2,2026-08-27,Flint Beecher,0,Petersburg Summerfield (Petersburg),42,0,MI,MI
 2,2026-08-27,Hamtramck,6,Warren De La Salle (Warren),71,0,MI,MI
+2,2026-08-27,Harper Woods (Harper Woods),20,Chelsea,29,0,MI,MI
 2,2026-08-27,Manchester,42,Sand Creek (Sand Creek),6,0,MI,MI
 2,2026-08-27,North Adams-Jerome (North Adams),0,Stryker (Stryker),54,0,MI,
 2,2026-08-27,Muskegon Mona Shores (Muskegon),27,Orchard Lake St Mary (Orchard Lake),35,0,MI,MI
@@ -918,7 +919,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 3,2026-09-03,Camden-Frontier (Camden),50,Tekonsha,14,0,MI,MI
 3,2026-09-03,Dearborn Divine Child (Dearborn),42,Lake Fenton,7,0,MI,MI
 3,2026-09-03,Detroit Cass Tech (Detroit),48,Grandville (Grandville),21,0,MI,MI
+3,2026-09-03,Detroit Mumford,14,U of D Jesuit (Detroit),20,0,MI,MI
 3,2026-09-03,Grand Rapids Forest Hills Central,21,Portage Central (Portage),42,0,MI,MI
+3,2026-09-03,Harper Woods (Harper Woods),48,Ferndale,12,0,MI,MI
 3,2026-09-03,North Adams-Jerome (North Adams),1,Athens,0,0,MI,MI
 3,2026-09-03,Portage Northern,0,Muskegon Mona Shores (Muskegon),33,0,MI,MI
 3,2026-09-03,Sand Creek (Sand Creek),50,Carson City-Crystal,8,0,MI,MI
@@ -1763,9 +1766,12 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 4,2026-09-11,Brother Rice (Bloomfield Hills),31,Warren De La Salle (Warren),28,0,MI,MI
 4,2026-09-11,Burr Oak,78,North Adams-Jerome (North Adams),0,0,MI,MI
 4,2026-09-11,Climax-Scotts,34,Adrian Lenawee Christian (Adrian),19,0,MI,MI
+4,2026-09-11,Detroit Cass Tech (Detroit),46,Detroit Southeastern,0,0,MI,MI
 4,2026-09-11,Detroit King (Detroit),41,Detroit Renaissance,0,0,MI,MI
+4,2026-09-11,U of D Jesuit (Detroit),35,Center Line,7,0,MI,MI
 4,2026-09-11,Erie Mason (Erie),8,Montpelier (Montpelier),39,0,MI,
 4,2026-09-11,New Boston Huron,15,Monroe St Mary Catholic Central (Monroe),55,0,MI,MI
+4,2026-09-11,Oak Park,6,Harper Woods (Harper Woods),54,0,MI,MI
 4,2026-09-11,Ottawa Lake Whiteford (Ottawa Lake),48,Hilltop (West Unity),14,0,MI,
 4,2026-09-11,Portage Central (Portage),25,Portage Northern,14,0,MI,MI
 4,2026-09-11,River Rouge (River Rouge),14,Muskegon (Muskegon),21,0,MI,MI
@@ -1870,6 +1876,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 5,2026-09-17,Ritchie County (Ellenboro),12,St Marys (St Marys),0,0,WV,WV
 5,2026-09-17,Wheeling Central Catholic (Wheeling),13,Union Local (Belmont),24,0,WV,
 5,2026-09-17,Detroit Henry Ford,6,Detroit King (Detroit),55,0,MI,MI
+5,2026-09-17,Detroit Mumford,0,Detroit Cass Tech (Detroit),52,0,MI,MI
 5,2026-09-17,Brashear (Pittsburgh),26,Perry Traditional Academy (Pittsburgh),24,0,PA,PA
 5,2026-09-17,Hickory (Hermitage),48,Titusville (Titusville),7,0,PA,PA
 5,2026-09-17,Erie (Erie),6,McDowell (Erie),63,0,PA,PA
@@ -2253,6 +2260,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 5,2026-09-18,Southfield Christian,19,Adrian Lenawee Christian (Adrian),62,0,MI,MI
 5,2026-09-18,Waldron (Waldron),0,Morenci (Morenci),36,0,MI,MI
 5,2026-09-18,Warren De La Salle (Warren),0,Novi Detroit Catholic Central (Novi),53,0,MI,MI
+5,2026-09-18,Southfield Arts and Technology,0,Harper Woods (Harper Woods),61,0,MI,MI
 5,2026-09-18,North Oakland Bucks (club) (Auburn Hills),7,Gibsonburg (Gibsonburg),42,0,MI,
 5,2026-09-18,Everett (Everett),0,Northern Bedford County,1,0,PA,PA
 5,2026-09-18,Meyersdale,30,Windber,33,0,PA,PA
@@ -2705,9 +2713,12 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 6,2026-09-25,Scott County (Georgetown),71,Collins (Shelbyville),60,0,KY,KY
 6,2026-09-25,Somerset (Somerset),42,Metcalfe County,0,0,KY,KY
 6,2026-09-25,Trinity (Louisville),44,St Xavier (Louisville),0,0,KY,KY
+6,2026-09-25,Detroit Country Day,17,U of D Jesuit (Detroit),3,0,MI,MI
 6,2026-09-25,Dearborn Divine Child (Dearborn),35,Ann Arbor Gabriel Richard (Ann Arbor),14,0,MI,MI
 6,2026-09-25,Detroit King (Detroit),7,Detroit Cass Tech (Detroit),20,0,MI,MI
+6,2026-09-25,Harper Woods (Harper Woods),41,Birmingham Groves,13,0,MI,MI
 6,2026-09-25,Litchfield (Litchfield),58,Camden-Frontier (Camden),40,0,MI,MI
+6,2026-09-25,Muskegon Mona Shores (Muskegon),42,Muskegon Reeths-Puffer,13,0,MI,MI
 6,2026-09-25,Orchard Lake St Mary (Orchard Lake),48,Brother Rice (Bloomfield Hills),20,0,MI,MI
 6,2026-09-25,Pittsford,50,North Adams-Jerome (North Adams),8,0,MI,MI
 6,2026-09-25,Portage Central (Portage),43,Kalamazoo Loy Norrix,0,0,MI,MI
@@ -3182,6 +3193,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 7,2026-10-02,Byron Center,28,Muskegon Mona Shores (Muskegon),29,0,MI,MI
 7,2026-10-02,Detroit King (Detroit),42,Detroit East English (Detroit),6,0,MI,MI
 7,2026-10-02,U of D Jesuit (Detroit),10,Lumen Christi (Jackson),45,0,MI,MI
+7,2026-10-02,Detroit Western,0,Detroit Cass Tech (Detroit),65,0,MI,MI
 7,2026-10-02,DeWitt (DeWitt),48,East Lansing,7,0,MI,MI
 7,2026-10-02,Erie Mason (Erie),8,North Central (Pioneer),51,0,MI,
 7,2026-10-02,Milan,0,Monroe St Mary Catholic Central (Monroe),50,0,MI,MI
@@ -3193,6 +3205,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 7,2026-10-02,River Rouge (River Rouge),22,Davison,46,0,MI,MI
 7,2026-10-02,Tekonsha,20,Waldron (Waldron),44,0,MI,MI
 7,2026-10-02,Bedford (Temperance),38,Dexter,35,0,MI,MI
+7,2026-10-02,Waterford Mott,12,Harper Woods (Harper Woods),47,0,MI,MI
 7,2026-10-02,North Star,47,Everett (Everett),0,0,PA,PA
 7,2026-10-02,Berlin Brothers Valley,0,Meyersdale,21,0,PA,PA
 7,2026-10-02,Butler (Butler),12,Hollidaysburg,52,0,PA,PA
@@ -3648,10 +3661,13 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 8,2026-10-09,Harlan County,8,Corbin (Corbin),55,0,KY,KY
 8,2026-10-09,Adrian Lenawee Christian (Adrian),43,Camden-Frontier (Camden),6,0,MI,MI
 8,2026-10-09,Brother Rice (Bloomfield Hills),27,Central Catholic (Toledo),49,0,MI,
+8,2026-10-09,Detroit Cass Tech (Detroit),67,Detroit Renaissance,0,0,MI,MI
 8,2026-10-09,Detroit Southeastern,0,Detroit King (Detroit),48,0,MI,MI
 8,2026-10-09,U of D Jesuit (Detroit),0,Dearborn Divine Child (Dearborn),27,0,MI,MI
+8,2026-10-09,Harper Woods (Harper Woods),47,Birmingham Seaholm (Birmingham),7,0,MI,MI
 8,2026-10-09,Litchfield (Litchfield),54,Pittsford,60,0,MI,MI
 8,2026-10-09,North Adams-Jerome (North Adams),6,Waldron (Waldron),60,0,MI,MI
+8,2026-10-09,Muskegon Mona Shores (Muskegon),44,Muskegon (Muskegon),21,0,MI,MI
 8,2026-10-09,Ottawa Lake Whiteford (Ottawa Lake),72,Erie Mason (Erie),0,0,MI,MI
 8,2026-10-09,Portage Central (Portage),61,Battle Creek Central,19,0,MI,MI
 8,2026-10-09,Novi Detroit Catholic Central (Novi),27,Orchard Lake St Mary (Orchard Lake),20,0,MI,MI
@@ -4102,7 +4118,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 9,2026-10-16,Woodford County (Versailles),44,Scott County (Georgetown),35,0,KY,KY
 9,2026-10-16,East Ridge,24,Shelby Valley (Pikeville),41,0,KY,KY
 9,2026-10-16,Adrian Lenawee Christian (Adrian),48,Concord (Concord),46,0,MI,MI
+9,2026-10-16,Ann Arbor Gabriel Richard (Ann Arbor),19,U of D Jesuit (Detroit),21,0,MI,MI
 9,2026-10-16,Camden-Frontier (Camden),70,North Adams-Jerome (North Adams),0,0,MI,MI
+9,2026-10-16,Clarkston,13,Harper Woods (Harper Woods),28,0,MI,MI
 9,2026-10-16,Detroit Denby (Detroit),6,Detroit Central,8,1,MI,MI
 9,2026-10-16,Detroit King (Detroit),20,Detroit Cass Tech (Detroit),21,1,MI,MI
 9,2026-10-16,DeWitt (DeWitt),14,Grand Ledge,28,0,MI,MI
@@ -4559,6 +4577,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 10,2026-10-23,Detroit King (Detroit),19,Archbishop Moeller (Cincinnati),37,0,MI,
 10,2026-10-23,U of D Jesuit (Detroit),7,Orchard Lake St Mary (Orchard Lake),56,0,MI,MI
 10,2026-10-23,Erie Mason (Erie),12,Petersburg Summerfield (Petersburg),46,0,MI,MI
+10,2026-10-23,Harper Woods (Harper Woods),18,Mason,24,0,MI,MI
 10,2026-10-23,Morenci (Morenci),18,Litchfield (Litchfield),70,0,MI,MI
 10,2026-10-23,Muskegon Mona Shores (Muskegon),37,River Rouge (River Rouge),28,0,MI,MI
 10,2026-10-23,Okemos,0,DeWitt (DeWitt),57,0,MI,MI
@@ -4579,16 +4598,35 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 10,2026-10-23,Alexandria Monroe,48,Northeastern (Fountain City),40,0,IN,IN
 10,2026-10-23,Batesville,63,South Dearborn (Aurora),14,0,IN,IN
 10,2026-10-23,Beech Grove,62,Richmond (Richmond),28,0,IN,IN
+10,2026-10-23,Centerville,27,Greensburg,49,0,IN,IN
+10,2026-10-23,Charlestown,36,Columbus East,62,0,IN,IN
+10,2026-10-23,Columbia City,21,Leo,6,0,IN,IN
+10,2026-10-23,Danville Community (Danville),42,Lebanon,13,0,IN,IN
+10,2026-10-23,East Noble,41,Wawasee,0,0,IN,IN
+10,2026-10-23,Eastbrook,20,Maconaquah,52,0,IN,IN
 10,2026-10-23,Bishop Dwenger (Fort Wayne),34,Fort Wayne North Side,0,0,IN,IN
+10,2026-10-23,Frankfort,6,Northview,77,0,IN,IN
+10,2026-10-23,Franklin Central,43,Southport (Indianapolis),0,0,IN,IN
+10,2026-10-23,Greenfield-Central,18,Mt. Vernon (Fortville),34,0,IN,IN
 10,2026-10-23,Bishop Chatard (Indianapolis),21,Guerin Catholic,12,0,IN,IN
 10,2026-10-23,Cardinal Ritter (Indianapolis),22,Covenant Christian (Indianapolis),21,0,IN,IN
+10,2026-10-23,Christel House - Manual (Indianapolis),0,Eastern Hancock,77,0,IN,IN
+10,2026-10-23,Indianapolis Lutheran (Indianapolis),56,Park Tudor,7,0,IN,IN
+10,2026-10-23,Indianapolis Scecina Memorial (Indianapolis),23,Triton Central,49,0,IN,IN
 10,2026-10-23,Lawrenceburg (Lawrenceburg),52,New Castle Chrysler,18,0,IN,IN
 10,2026-10-23,Linton-Stockton (Linton),62,Pike Central,0,0,IN,IN
 10,2026-10-23,Madison Consolidated,7,East Central (St Leon),51,0,IN,IN
+10,2026-10-23,Martinsville,21,Mooresville,48,0,IN,IN
 10,2026-10-23,Mississinewa,40,Hamilton Heights (Arcadia),47,0,IN,IN
+10,2026-10-23,New Haven,6,DeKalb,55,0,IN,IN
 10,2026-10-23,Roncalli (Indianapolis),41,Connersville,20,0,IN,IN
+10,2026-10-23,Rushville Consolidated,19,Franklin County (Brookville),65,0,IN,IN
+10,2026-10-23,Shelbyville,35,Silver Creek,25,0,IN,IN
 10,2026-10-23,South Putnam,56,Cascade,33,0,IN,IN
 10,2026-10-23,Southwood,34,Blackhawk Christian (Fort Wayne),28,0,IN,IN
+10,2026-10-23,West Lafayette,49,Northwestern,14,0,IN,IN
+10,2026-10-23,Indianapolis Shortridge (Indianapolis),21,Brebeuf Jesuit Preparatory,42,0,IN,IN
+10,2026-10-23,Crispus Attucks (Indianapolis),34,Greenwood Community,45,0,IN,IN
 10,2026-10-23,Baylor (Chattanooga),27,Ensworth (Nashville),7,0,TN,TN
 10,2026-10-23,Knoxville Catholic,13,Christ Presbyterian Academy (Nashville),14,0,TN,TN
 10,2026-10-23,Oakland (Murfreesboro),42,Stewarts Creek (Smyrna),0,0,TN,TN
@@ -4748,6 +4786,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 11,2026-10-30,Ridgemont (Mt Victory),13,New Bremen (New Bremen),63,0,,
 11,2026-10-30,Tri-County North (Lewisburg),13,Fort Loramie (Fort Loramie),43,0,,
 11,2026-10-30,Upper Scioto Valley (McGuffey),34,Cincinnati Country Day (Cincinnati),41,0,,
+11,2026-10-29,Hempfield Area (Greensburg),0,Central Catholic (Pittsburgh),45,0,PA,PA
+11,2026-10-29,Erie (Erie),21,McDowell (Erie),55,0,PA,PA
 11,2026-10-29,Middle Tennessee Christian School (Murfreesboro),14,Providence Christian Academy (Murfreesboro),11,0,TN,TN
 11,2026-10-30,Clay-Battelle (Blacksville),49,Madonna (Weirton),20,0,WV,WV
 11,2026-10-30,East Hardy (Baker),28,Cameron (Cameron),21,0,WV,WV
@@ -4776,6 +4816,19 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 11,2026-10-30,Simon Kenton (Independence),14,Cooper (Union),25,0,KY,KY
 11,2026-10-30,St Xavier (Louisville),16,Madison Central,28,0,KY,KY
 11,2026-10-30,Great Crossing (Georgetown),14,Corbin (Corbin),56,0,KY,KY
+11,2026-10-30,Birmingham Groves,12,Orchard Lake St Mary (Orchard Lake),40,0,MI,MI
+11,2026-10-30,Brooklyn Columbia Central,27,Lumen Christi (Jackson),56,0,MI,MI
+11,2026-10-30,Grosse Pointe North,3,Detroit King (Detroit),41,0,MI,MI
+11,2026-10-30,Hudsonville,14,Portage Central (Portage),21,0,MI,MI
+11,2026-10-30,Lake Orion,6,Novi Detroit Catholic Central (Novi),43,0,MI,MI
+11,2026-10-30,Lansing Sexton,27,Dearborn Divine Child (Dearborn),45,0,MI,MI
+11,2026-10-30,Livonia Churchill,30,Bedford (Temperance),34,0,MI,MI
+11,2026-10-30,Roseville,27,Brother Rice (Bloomfield Hills),45,0,MI,MI
+11,2026-10-30,Sand Creek (Sand Creek),6,Hudson,54,0,MI,MI
+11,2026-10-30,Traverse City Central,42,Muskegon Mona Shores (Muskegon),49,0,MI,MI
+11,2026-10-30,Warren De La Salle (Warren),42,Trenton,21,0,MI,MI
+11,2026-10-30,Warren Fitzgerald,8,Harper Woods (Harper Woods),50,0,MI,MI
+11,2026-10-30,Plymouth (Plymouth),13,Detroit Cass Tech (Detroit),55,0,MI,MI
 11,2026-10-30,Everett (Everett),12,Curwensville,23,0,PA,PA
 11,2026-10-30,Meyersdale,27,Juniata Valley,29,0,PA,PA
 11,2026-10-30,Pine-Richland (Gibsonia),49,Plum,21,0,PA,PA
@@ -4784,6 +4837,25 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 11,2026-10-30,Brashear (Pittsburgh),26,Butler (Butler),55,0,PA,PA
 11,2026-10-30,Moniteau (West Sunbury),8,Central Clarion (co-op),73,0,PA,PA
 11,2026-10-30,Meadville,7,Cathedral Prep (Erie),41,0,PA,PA
+11,2026-10-30,Bloomington North,40,Seymour,7,0,IN,IN
+11,2026-10-30,Brebeuf Jesuit Preparatory,7,Danville Community (Danville),38,0,IN,IN
+11,2026-10-30,Columbia City,17,East Noble,53,0,IN,IN
+11,2026-10-30,Columbus East,47,Shelbyville,7,0,IN,IN
+11,2026-10-30,Decatur Central,23,Franklin Central,41,0,IN,IN
+11,2026-10-30,DeKalb,13,Bishop Dwenger (Fort Wayne),43,0,IN,IN
+11,2026-10-30,Eastern Hancock,39,Cardinal Ritter (Indianapolis),0,0,IN,IN
+11,2026-10-30,Franklin Community,0,Bloomington South (Bloomington),63,0,IN,IN
+11,2026-10-30,Franklin County (Brookville),0,Batesville,35,0,IN,IN
+11,2026-10-30,Greensburg,23,Lawrenceburg (Lawrenceburg),57,0,IN,IN
+11,2026-10-30,Greenwood Community,13,Roncalli (Indianapolis),56,0,IN,IN
+11,2026-10-30,Cathedral (Indianapolis),49,Mt. Vernon (Fortville),7,0,IN,IN
+11,2026-10-30,Jennings County (North Vernon),7,East Central (St Leon),69,0,IN,IN
+11,2026-10-30,Maconaquah,26,West Lafayette,54,0,IN,IN
+11,2026-10-30,Mooresville,22,Beech Grove,15,0,IN,IN
+11,2026-10-30,New Palestine,53,Pendleton Heights,35,0,IN,IN
+11,2026-10-30,Northview,31,Bishop Chatard (Indianapolis),38,0,IN,IN
+11,2026-10-30,Triton Central,13,Indianapolis Lutheran (Indianapolis),35,0,IN,IN
+11,2026-10-30,Western,6,Hamilton Heights (Arcadia),30,0,IN,IN
 11,2026-10-30,Baylor (Chattanooga),21,Knoxville Catholic,7,0,TN,TN
 11,2026-10-30,McCallie,31,Christ Presbyterian Academy (Nashville),26,0,TN,TN
 11,2026-10-30,Oakland (Murfreesboro),34,Riverdale,36,0,TN,TN
@@ -4799,10 +4871,12 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 11,2026-10-30,AZ Compass Prep (Chandler),25,Cornerstone Christian (San Antonio),41,0,AZ,TX
 11,2026-10-31,Chalker (Southington),20,St Mary Central Catholic (Sandusky),49,0,,
 11,2026-10-31,Plymouth (Plymouth),8,St Joseph Central Catholic (Fremont),40,0,,
+11,2026-10-31,Bronson,16,Ottawa Lake Whiteford (Ottawa Lake),22,0,MI,MI
 11,2026-10-31,University Prep (USO co-op) (Pittsburgh),0,Westinghouse (Pittsburgh),50,1,PA,PA
 11,2026-10-31,Kiski Prep (Saltsburg),45,Linsly (Wheeling),8,0,PA,WV
 11,2026-10-31,DeMatha Catholic (Hyattsville),30,Gonzaga (Washington),14,0,MD,DC
 11,2026-10-31,St Francis Prep (Fresh Meadows),20,Kellenberg Memorial (Uniondale),37,0,NY,NY
+11,2026-10-31,Penns Grove (Carneys Point),0,Salem (Salem),40,0,NJ,NJ
 11,2026-10-31,Pennington (Pennington),35,Long Island Lutheran (Brookville),0,0,NJ,NY
 12,2026-11-06,Canton McKinley (Canton),27,Austintown-Fitch (Austintown),22,0,,
 12,2026-11-06,Hudson (Hudson),44,Jackson (Massillon),14,0,,
@@ -4939,13 +5013,39 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 12,2026-11-06,Russell County,7,Corbin (Corbin),64,0,KY,KY
 12,2026-11-06,Washington County,6,Somerset (Somerset),42,0,KY,KY
 12,2026-11-06,Collins (Shelbyville),45,Dixie Heights (Edgewood),35,0,KY,KY
+12,2026-11-06,Adrian,14,Dearborn Divine Child (Dearborn),49,0,MI,MI
+12,2026-11-06,Dearborn Fordson,14,Detroit Cass Tech (Detroit),28,0,MI,MI
+12,2026-11-06,Detroit King (Detroit),6,Harper Woods (Harper Woods),20,0,MI,MI
+12,2026-11-06,North Farmington,14,Brother Rice (Bloomfield Hills),35,0,MI,MI
+12,2026-11-06,Grandville (Grandville),18,Portage Central (Portage),33,0,MI,MI
+12,2026-11-06,Napoleon,0,Lumen Christi (Jackson),37,0,MI,MI
+12,2026-11-06,Muskegon Mona Shores (Muskegon),49,Caledonia (Caledonia),35,0,MI,MI
+12,2026-11-06,Ottawa Lake Whiteford (Ottawa Lake),38,Monroe St Mary Catholic Central (Monroe),34,0,MI,MI
+12,2026-11-06,Oxford,27,Novi Detroit Catholic Central (Novi),40,0,MI,MI
+12,2026-11-06,St Clair Shores Lakeview,7,Orchard Lake St Mary (Orchard Lake),42,0,MI,MI
+12,2026-11-06,Bedford (Temperance),0,Grosse Pointe South,42,0,MI,MI
+12,2026-11-06,Warren De La Salle (Warren),27,Port Huron,10,0,MI,MI
+12,2026-11-06,Everett (Everett),7,North Star,42,0,PA,PA
+12,2026-11-06,Altoona (Altoona),41,McDowell (Erie),47,0,PA,PA
 12,2026-11-06,Beaver Falls,28,McGuffey,7,0,PA,PA
 12,2026-11-06,Freedom,8,Steel Valley,47,0,PA,PA
 12,2026-11-06,Chartiers Houston,22,Western Beaver (Industry),44,0,PA,PA
 12,2026-11-06,Monessen,6,Jeannette (Jeannette),0,0,PA,PA
+12,2026-11-06,Oil City (Oil City),0,Cathedral Prep (Erie),37,1,PA,PA
 12,2026-11-06,Fort LeBoeuf,35,Corry (Corry),27,1,PA,PA
 12,2026-11-06,North East (North East),6,Grove City,42,1,PA,PA
+12,2026-11-06,Erie (Erie),0,State College,55,0,PA,PA
 12,2026-11-06,Central Clarion (co-op),7,Karns City,28,1,PA,PA
+12,2026-11-06,Bloomington South (Bloomington),40,Bloomington North,0,0,IN,IN
+12,2026-11-06,Danville Community (Danville),8,Bishop Chatard (Indianapolis),41,0,IN,IN
+12,2026-11-06,East Central (St Leon),63,Columbus East,30,0,IN,IN
+12,2026-11-06,Bishop Dwenger (Fort Wayne),35,East Noble,14,0,IN,IN
+12,2026-11-06,Hamilton Heights (Arcadia),34,West Lafayette,28,0,IN,IN
+12,2026-11-06,Indianapolis Lutheran (Indianapolis),6,Eastern Hancock,39,0,IN,IN
+12,2026-11-06,Lawrenceburg (Lawrenceburg),28,Batesville,14,0,IN,IN
+12,2026-11-06,Mooresville,19,Roncalli (Indianapolis),55,0,IN,IN
+12,2026-11-06,New Palestine,21,Cathedral (Indianapolis),24,0,IN,IN
+12,2026-11-06,Warren Central (Indianapolis),49,Franklin Central,20,0,IN,IN
 12,2026-11-06,Christ Presbyterian Academy (Nashville),34,Christian Brothers (Memphis),14,0,TN,TN
 12,2026-11-06,Oakland (Murfreesboro),36,Lebanon,14,0,TN,TN
 12,2026-11-06,Tottenville (Staten Island),14,Eagle Academy for Young Men II (Brooklyn),38,0,NY,NY
@@ -4958,6 +5058,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 12,2026-11-07,University Prep (USO co-op) (Pittsburgh),6,Clearfield,34,1,PA,PA
 12,2026-11-07,Good Counsel (Wheaton),28,Bishop McNamara (Forestville),21,0,MD,MD
 12,2026-11-07,St Francis Prep (Fresh Meadows),7,Kellenberg Memorial (Uniondale),23,0,NY,NY
+12,2026-11-07,Woodstown (Woodstown),0,Salem (Salem),36,0,NJ,NJ
 12,2026-11-07,NFL Academy (Loughborough),56,Spanish National Team U19,9,0,UK,SPAIN
 13,2026-11-13,Canton McKinley (Canton),13,Mentor (Mentor),16,0,,
 13,2026-11-13,Hudson (Hudson),14,St Edward (Lakewood),38,0,,
@@ -5031,8 +5132,46 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,St Henry (Erlanger),7,Beechwood (Fort Mitchell),63,0,KY,KY
 13,2026-11-13,St Xavier (Louisville),0,Trinity (Louisville),35,0,KY,KY
 13,2026-11-13,Wayne County,14,Corbin (Corbin),56,0,KY,KY
+13,2026-11-13,Belding,20,Lumen Christi (Jackson),56,0,MI,MI
+13,2026-11-13,Dearborn Divine Child (Dearborn),21,Goodrich,14,0,MI,MI
+13,2026-11-13,Jonesville,20,Ottawa Lake Whiteford (Ottawa Lake),32,0,MI,MI
+13,2026-11-13,Northville,30,Detroit Cass Tech (Detroit),40,0,MI,MI
+13,2026-11-13,Muskegon Mona Shores (Muskegon),45,Byron Center,28,0,MI,MI
+13,2026-11-13,Orchard Lake St Mary (Orchard Lake),48,Brother Rice (Bloomfield Hills),14,0,MI,MI
+13,2026-11-13,Novi Detroit Catholic Central (Novi),21,Clarkston,7,0,MI,MI
+13,2026-11-13,Warren De La Salle (Warren),13,Harper Woods (Harper Woods),38,0,MI,MI
+13,2026-11-13,Hempfield Area (Greensburg),13,Central Catholic (Pittsburgh),45,0,PA,PA
+13,2026-11-13,Trinity (Washington),6,Pine-Richland (Gibsonia),24,0,PA,PA
 13,2026-11-13,Beaver Falls,12,Bishop Canevin,49,1,PA,PA
 13,2026-11-13,Western Beaver (Industry),8,Steel Valley,6,1,PA,PA
+13,2026-11-13,Karns City,21,Westinghouse (Pittsburgh),50,0,PA,PA
+13,2026-11-13,McDowell (Erie),14,State College,46,0,PA,PA
+13,2026-11-13,Cathedral Prep (Erie),31,General McLane (Edinboro),35,1,PA,PA
+13,2026-11-13,Fort LeBoeuf,7,Hickory (Hermitage),49,1,PA,PA
+13,2026-11-13,Grove City,14,Sharon (Sharon),27,1,PA,PA
+13,2026-11-13,Angola,0,Andrean,35,0,IN,IN
+13,2026-11-13,Bluffton (Bluffton),47,Hamilton Heights (Arcadia),48,0,IN,IN
+13,2026-11-13,Brownsburg,55,Lawrence North (Indianapolis),19,0,IN,IN
+13,2026-11-13,Carmel (Carmel),38,Carroll (Fort Wayne),7,0,IN,IN
+13,2026-11-13,Castle,14,Bloomington South (Bloomington),38,0,IN,IN
+13,2026-11-13,Center Grove (Greenwood),6,Warren Central (Indianapolis),13,0,IN,IN
+13,2026-11-13,Chesterton,40,Concord,27,0,IN,IN
+13,2026-11-13,Eastern Hancock,13,South Putnam,50,0,IN,IN
+13,2026-11-13,Hobart,10,Northridge,56,0,IN,IN
+13,2026-11-13,Indian Creek,31,Evansville Reitz Memorial,28,0,IN,IN
+13,2026-11-13,Bishop Chatard (Indianapolis),24,Roncalli (Indianapolis),7,0,IN,IN
+13,2026-11-13,Cathedral (Indianapolis),45,Plainfield,14,0,IN,IN
+13,2026-11-13,Knightstown,21,Milan,48,0,IN,IN
+13,2026-11-13,Lapel,56,Oak Hill,14,0,IN,IN
+13,2026-11-13,Muncie Central,14,Bishop Dwenger (Fort Wayne),40,0,IN,IN
+13,2026-11-13,North Daviess,0,Riverton Parke,27,0,IN,IN
+13,2026-11-13,North Judson-San Pierre,42,Clinton Prairie,7,0,IN,IN
+13,2026-11-13,North Posey,28,Brownstown Central,63,0,IN,IN
+13,2026-11-13,Penn (Mishawaka),44,Crown Point,27,0,IN,IN
+13,2026-11-13,Pioneer,21,South Adams (Berne),49,0,IN,IN
+13,2026-11-13,Tri-West Hendricks,24,Lawrenceburg (Lawrenceburg),20,0,IN,IN
+13,2026-11-13,Warsaw Community,49,Lafayette Jefferson,39,0,IN,IN
+13,2026-11-13,Wheeler,14,Eastside,27,0,IN,IN
 13,2026-11-13,Christ Presbyterian Academy (Nashville),7,Baylor (Chattanooga),49,0,TN,TN
 13,2026-11-13,Jackson Christian,23,Middle Tennessee Christian School (Murfreesboro),13,0,TN,TN
 13,2026-11-13,Oakland (Murfreesboro),21,Maryville,22,0,TN,TN
@@ -5041,9 +5180,16 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,Legacy Sport Sciences (Spring),13,Cornerstone Christian (San Antonio),46,0,TX,TX
 13,2026-11-14,Clay-Battelle (Blacksville),6,Sherman (Seth),34,0,WV,WV
 13,2026-11-14,Webster County,36,East Hardy (Baker),50,0,WV,WV
+13,2026-11-14,Portage Central (Portage),20,East Kentwood,23,0,MI,MI
+13,2026-11-14,Maplewood (Guys Mills),13,Mercyhurst Prep (Erie),55,1,PA,PA
+13,2026-11-14,Saegertown,14,Wilmington (New Wilmington),54,1,PA,PA
+13,2026-11-14,Iroquois,0,Farrell (Farrell),63,1,PA,PA
+13,2026-11-14,Sharpsville (Sharpsville),14,Greenville,49,1,PA,PA
+13,2026-11-14,Heritage Hills,7,East Central (St Leon),35,0,IN,IN
 13,2026-11-14,St Joseph's Collegiate (Buffalo),23,Canisius (Buffalo),41,0,NY,NY
 13,2026-11-14,Fordham Prep (Bronx),24,Kellenberg Memorial (Uniondale),21,0,NY,NY
 13,2026-11-14,Eagle Academy for Young Men II (Brooklyn),40,DeWitt Clinton (Bronx),8,0,NY,NY
+13,2026-11-14,Salem (Salem),38,Paulsboro (Paulsboro),14,0,NJ,NJ
 13,2026-11-14,NFL Academy (Loughborough),77,Team Austria U19,17,0,UK,SPAIN
 14,2026-11-20,Mentor (Mentor),3,St Edward (Lakewood),45,1,,
 14,2026-11-20,Wayne (Huber Heights),14,Springfield (Springfield),35,1,,
@@ -5074,8 +5220,48 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 14,2026-11-20,Danville (Danville),58,Symmes Valley (Willow Wood),20,1,,
 14,2026-11-20,New Bremen (New Bremen),9,Marion Local (Maria Stein),42,1,,
 14,2026-11-20,Cameron (Cameron),7,Wahama (Mason),39,0,WV,WV
+14,2026-11-20,Morgantown (Morgantown),38,Cabell Midland (Ona),28,0,WV,WV
+14,2026-11-20,Musselman,0,Martinsburg (Martinsburg),51,0,WV,WV
 14,2026-11-20,Pendleton County,21,Wheeling Central Catholic (Wheeling),20,0,WV,WV
+14,2026-11-20,Bourbon County (Paris),28,Lloyd Memorial (Erlanger),29,0,KY,KY
+14,2026-11-20,Corbin (Corbin),33,Highlands (Fort Thomas),42,0,KY,KY
+14,2026-11-20,Covington Catholic (Park Hills),38,Boyle County (Danville),14,0,KY,KY
+14,2026-11-20,Holy Cross (Covington),23,Bethlehem,30,0,KY,KY
+14,2026-11-20,Simon Kenton (Independence),7,Frederick Douglass (Lexington),42,0,KY,KY
+14,2026-11-20,Somerset (Somerset),14,Lexington Christian (Lexington),42,0,KY,KY
+14,2026-11-20,Walton-Verona (Walton),0,Beechwood (Fort Mitchell),62,0,KY,KY
+14,2026-11-20,South Warren (Bowling Green),9,Trinity (Louisville),48,0,KY,KY
+14,2026-11-20,State College,42,Williamsport,9,0,PA,PA
+14,2026-11-20,North Hills,7,Pine-Richland (Gibsonia),42,1,PA,PA
+14,2026-11-20,Western Beaver (Industry),0,Bishop Canevin,61,1,PA,PA
+14,2026-11-20,Greenville,20,Farrell (Farrell),51,1,PA,PA
+14,2026-11-20,Andrean,24,Hamilton Heights (Arcadia),7,0,IN,IN
+14,2026-11-20,Bloomington South (Bloomington),21,Cathedral (Indianapolis),24,0,IN,IN
+14,2026-11-20,Chesterton,21,Warsaw Community,45,0,IN,IN
+14,2026-11-20,East Central (St Leon),20,Bishop Chatard (Indianapolis),21,0,IN,IN
+14,2026-11-20,Eastside,7,Lapel,42,0,IN,IN
+14,2026-11-20,Northridge,22,Bishop Dwenger (Fort Wayne),21,0,IN,IN
+14,2026-11-20,Penn (Mishawaka),49,Carmel (Carmel),45,0,IN,IN
+14,2026-11-20,South Adams (Berne),21,North Judson-San Pierre,14,0,IN,IN
+14,2026-11-20,South Putnam,35,Brownstown Central,28,0,IN,IN
+14,2026-11-20,Tri-West Hendricks,24,Indian Creek,21,0,IN,IN
+14,2026-11-20,Warren Central (Indianapolis),17,Brownsburg,35,0,IN,IN
 14,2026-11-20,Susan Wagner (Staten Island),12,Eagle Academy for Young Men II (Brooklyn),52,0,NY,NY
+14,2026-11-20,Salem (Salem),6,Arthur P Schalick (Pittsgrove),21,0,NJ,NJ
+14,2026-11-21,Huntington (Huntington),31,University (Morgantown),24,0,WV,WV
+14,2026-11-21,Spring Valley (Huntington),21,Herbert Hoover (Elkview),49,0,WV,WV
+14,2026-11-21,Spring Mills (Martinsburg),0,George Washington (Charleston),49,0,WV,WV
+14,2026-11-21,Detroit Country Day,7,Dearborn Divine Child (Dearborn),42,0,MI,MI
+14,2026-11-21,Chelsea,15,Harper Woods (Harper Woods),42,0,MI,MI
+14,2026-11-21,Detroit Cass Tech (Detroit),29,Romeo,30,0,MI,MI
+14,2026-11-21,Muskegon Mona Shores (Muskegon),35,Milford,13,0,MI,MI
+14,2026-11-21,Orchard Lake St Mary (Orchard Lake),61,Grosse Pointe South,42,0,MI,MI
+14,2026-11-21,Ottawa Lake Whiteford (Ottawa Lake),52,Ravenna,25,0,MI,MI
+14,2026-11-21,Novi Detroit Catholic Central (Novi),31,East Kentwood,17,0,MI,MI
+14,2026-11-21,Detroit Edison PSA Early College (Detroit),20,Lumen Christi (Jackson),29,0,MI,MI
+14,2026-11-21,Canon McMillan,7,Central Catholic (Pittsburgh),57,1,PA,PA
+14,2026-11-21,Westinghouse (Pittsburgh),65,North Star,13,1,PA,PA
+14,2026-11-21,Milan,38,Riverton Parke,26,0,IN,IN
 15,2026-11-27,St Edward (Lakewood),35,Pickerington North (Pickerington),7,1,,
 15,2026-11-27,Springfield (Springfield),13,Princeton (Cincinnati),20,1,,
 15,2026-11-27,Nordonia (Macedonia),6,Bishop Watterson (Columbus),48,1,,
@@ -5091,3 +5277,45 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 15,2026-11-27,Cuyahoga Heights (Cuyahoga Heights),0,Danville (Danville),32,1,,
 15,2026-11-27,Hopewell-Loudon (Bascom),0,Marion Local (Maria Stein),33,1,,
 15,2026-11-26,Loyola / Blakefield (Towson),8,Calvert Hall (Towson),6,0,MD,MD
+15,2026-11-27,Morgantown (Morgantown),15,George Washington (Charleston),31,0,WV,WV
+15,2026-11-27,Pendleton County,32,Wahama (Mason),15,0,WV,WV
+15,2026-11-27,Beechwood (Fort Mitchell),49,Lexington Christian (Lexington),21,0,KY,KY
+15,2026-11-27,Covington Catholic (Park Hills),42,Paducah Tilghman (Paducah),7,0,KY,KY
+15,2026-11-27,Lloyd Memorial (Erlanger),14,Lexington Catholic (Lexington),35,0,KY,KY
+15,2026-11-27,Trinity (Louisville),35,Frederick Douglass (Lexington),6,0,KY,KY
+15,2026-11-27,North Oldham,14,Highlands (Fort Thomas),48,0,KY,KY
+15,2026-11-27,Dearborn Divine Child (Dearborn),28,Grand Rapids Kenowa Hills,21,1,MI,MI
+15,2026-11-27,Lumen Christi (Jackson),50,Almont,22,1,MI,MI
+15,2026-11-27,Beal City,35,Hudson,13,1,MI,MI
+15,2026-11-27,Orchard Lake St Mary (Orchard Lake),48,Muskegon Mona Shores (Muskegon),34,1,MI,MI
+15,2026-11-27,State College,27,Central Catholic (Pittsburgh),34,1,PA,PA
+15,2026-11-27,Farrell (Farrell),40,Richland,14,1,PA,PA
+15,2026-11-27,Lapel,35,South Putnam,28,1,IN,IN
+15,2026-11-27,Northridge,0,Bishop Chatard (Indianapolis),45,1,IN,IN
+15,2026-11-27,Penn (Mishawaka),35,Brownsburg,59,1,IN,IN
+15,2026-11-28,Huntington (Huntington),7,Martinsburg (Martinsburg),56,0,WV,WV
+15,2026-11-28,Frankenmuth,40,Grand Rapids West Catholic (Grand Rapids),42,1,MI,MI
+15,2026-11-28,Ottawa Lake Whiteford (Ottawa Lake),24,Ithaca,49,1,MI,MI
+15,2026-11-28,Novi Detroit Catholic Central (Novi),47,Romeo,7,1,MI,MI
+15,2026-11-28,Zeeland West (Zeeland),36,Harper Woods (Harper Woods),50,1,MI,MI
+15,2026-11-28,Penn Trafford,14,Pine-Richland (Gibsonia),42,1,PA,PA
+15,2026-11-28,Westinghouse (Pittsburgh),43,Southern Columbia,21,1,PA,PA
+15,2026-11-28,Andrean,7,Tri-West Hendricks,14,1,IN,IN
+15,2026-11-28,South Adams (Berne),42,Milan,35,1,IN,IN
+15,2026-11-28,Warsaw Community,21,Cathedral (Indianapolis),28,1,IN,IN
+15,2026-11-29,Arthur P Schalick (Pittsgrove),21,Newton (Newton),27,1,NJ,NJ
+16,2026-12-04,Princeton (Cincinnati),31,St Edward (Lakewood),30,1,,
+16,2026-12-03,Bishop Watterson (Columbus),54,Anderson (Cincinnati),20,1,,
+16,2026-12-04,Tippecanoe (Tipp City),31,Ursuline (Youngstown),21,1,,
+16,2026-12-04,Perry (Perry),7,Ironton (Ironton),31,1,,
+16,2026-12-05,Marion Local (Maria Stein),38,Danville (Danville),0,1,,
+16,2026-12-04,Martinsburg (Martinsburg),35,George Washington (Charleston),7,1,WV,WV
+16,2026-12-04,South Charleston,28,Herbert Hoover (Elkview),70,1,WV,WV
+16,2026-12-04,Beechwood (Fort Mitchell),49,Owensboro Catholic (Owensboro),7,1,KY,KY
+16,2026-12-04,Covington Catholic (Park Hills),27,Highlands (Fort Thomas),41,1,KY,KY
+16,2026-12-04,Kentucky Country Day (Louisville),14,Pikeville (Pikeville),28,1,KY,KY
+16,2026-12-04,Pine-Richland (Gibsonia),59,Twin Valley,20,1,PA,PA
+16,2026-12-04,Wilmington (New Wilmington),7,Fort Cherry,28,1,PA,PA
+16,2026-12-04,Imhotep Charter (Philadelphia),26,Springfield (Delco) (Springfield),14,1,PA,PA
+16,2026-12-04,Hilton (Hilton),28,Somers (Lincolndale),27,1,NY,NY
+16,2026-12-04,Tuckahoe (Eastchester),7,Dolgeville,34,1,NY,NY
