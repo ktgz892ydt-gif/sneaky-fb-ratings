@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:22:33+00:00",
+ "generatedAt": "2026-12-06T07:45:02+00:00",
  "season": 2025,
  "weeksLoaded": [
   1,
@@ -130578,10 +130578,10 @@
   "bySeason": {
    "live": {
     "2026": {
-     "games": 1743,
-     "accuracy": 0.79,
-     "logloss": 0.4509,
-     "brier": 0.1462,
+     "games": 1748,
+     "accuracy": 0.7895,
+     "logloss": 0.4514,
+     "brier": 0.1464,
      "meanMarginError": 15.88
     }
    },
@@ -130611,10 +130611,10 @@
   },
   "overall": {
    "live": {
-    "games": 1743,
-    "accuracy": 0.79,
-    "logloss": 0.4509,
-    "brier": 0.1462,
+    "games": 1748,
+    "accuracy": 0.7895,
+    "logloss": 0.4514,
+    "brier": 0.1464,
     "meanMarginError": 15.88
    },
    "backtest": {
@@ -130666,23 +130666,23 @@
     },
     "0.6": {
      "predicted": 0.6,
-     "actual": 0.6513,
-     "n": 304
+     "actual": 0.6492,
+     "n": 305
     },
     "0.7": {
      "predicted": 0.7,
-     "actual": 0.7434,
-     "n": 339
+     "actual": 0.7441,
+     "n": 340
     },
     "0.8": {
      "predicted": 0.8,
-     "actual": 0.8277,
-     "n": 354
+     "actual": 0.8258,
+     "n": 356
     },
     "0.9": {
      "predicted": 0.9,
-     "actual": 0.9192,
-     "n": 396
+     "actual": 0.9194,
+     "n": 397
     },
     "1.0": {
      "predicted": 1.0,

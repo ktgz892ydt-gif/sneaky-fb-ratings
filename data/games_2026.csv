@@ -5056,6 +5056,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 12,2026-11-07,St Joseph Central Catholic (Fremont),25,St Mary Central Catholic (Sandusky),35,1,,
 12,2026-11-07,Linsly (Wheeling),14,Wyoming Seminary,28,0,WV,PA
 12,2026-11-07,University Prep (USO co-op) (Pittsburgh),6,Clearfield,34,1,PA,PA
+12,2026-11-07,West Philadelphia (Philadelphia),0,Imhotep Charter (Philadelphia),35,1,PA,PA
 12,2026-11-07,Good Counsel (Wheaton),28,Bishop McNamara (Forestville),21,0,MD,MD
 12,2026-11-07,St Francis Prep (Fresh Meadows),7,Kellenberg Memorial (Uniondale),23,0,NY,NY
 12,2026-11-07,Woodstown (Woodstown),0,Salem (Salem),36,0,NJ,NJ
@@ -5231,10 +5232,44 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 14,2026-11-20,Somerset (Somerset),14,Lexington Christian (Lexington),42,0,KY,KY
 14,2026-11-20,Walton-Verona (Walton),0,Beechwood (Fort Mitchell),62,0,KY,KY
 14,2026-11-20,South Warren (Bowling Green),9,Trinity (Louisville),48,0,KY,KY
+14,2026-11-20,Spring Ford,17,Downingtown East,14,0,PA,PA
+14,2026-11-20,Great Valley,0,Springfield (Delco) (Springfield),43,0,PA,PA
+14,2026-11-20,North Pocono,26,Dallas,7,0,PA,PA
+14,2026-11-20,Dunmore,42,Northern Lehigh,7,0,PA,PA
+14,2026-11-20,Harrisburg,35,Central York (York),27,0,PA,PA
+14,2026-11-20,Cedar Crest,14,Bishop McDevitt (Harrisburg),51,0,PA,PA
+14,2026-11-20,Solanco,35,Northern (Dillsburg),7,0,PA,PA
+14,2026-11-20,Exeter Township,7,Twin Valley,56,0,PA,PA
+14,2026-11-20,Lampeter-Strasburg (Lancaster),14,West York,13,0,PA,PA
+14,2026-11-20,Susquehanna Township,42,Hanover,9,0,PA,PA
+14,2026-11-20,Annville Cleona,10,Wyomissing,31,1,PA,PA
+14,2026-11-20,Athens,7,Mount Carmel,49,0,PA,PA
+14,2026-11-20,Line Mountain,24,Montgomery,27,0,PA,PA
+14,2026-11-20,South Williamsport,7,Southern Columbia,35,0,PA,PA
+14,2026-11-20,Northern Bedford County,20,Steelton Highspire,45,1,PA,PA
 14,2026-11-20,State College,42,Williamsport,9,0,PA,PA
+14,2026-11-20,Bellefonte,38,Shikellamy,21,0,PA,PA
+14,2026-11-20,Richland,56,Mount Union,28,1,PA,PA
 14,2026-11-20,North Hills,7,Pine-Richland (Gibsonia),42,1,PA,PA
+14,2026-11-20,Upper Saint Clair,14,Penn Trafford,17,1,PA,PA
+14,2026-11-20,Hopewell,66,Imani Christian Academy (Pittsburgh),60,1,PA,PA
+14,2026-11-20,Belle Vernon Area,24,Avonworth (Pittsburgh),38,1,PA,PA
+14,2026-11-20,Apollo Ridge,9,Seton LaSalle,55,1,PA,PA
+14,2026-11-20,Fort Cherry,45,Washington,21,1,PA,PA
 14,2026-11-20,Western Beaver (Industry),0,Bishop Canevin,61,1,PA,PA
+14,2026-11-20,Clairton (Clairton),14,Shenango,7,1,PA,PA
+14,2026-11-20,Port Allegany (Port Allegany),28,Keystone (Knox),20,1,PA,PA
+14,2026-11-20,General McLane (Edinboro),54,Clearfield,13,0,PA,PA
 14,2026-11-20,Greenville,20,Farrell (Farrell),51,1,PA,PA
+14,2026-11-20,Parkland,20,Nazareth,28,1,PA,PA
+14,2026-11-20,Southern Lehigh,46,Abington Heights,15,0,PA,PA
+14,2026-11-20,Bethlehem Catholic,34,Blue Mountain,37,1,PA,PA
+14,2026-11-20,Notre Dame-Green Pond (Easton),44,Northwestern Lehigh (New Tripoli),13,1,PA,PA
+14,2026-11-20,Williams Valley,1,Belmont Charter (Philadelphia),0,1,PA,PA
+14,2026-11-20,Council Rock South,13,Central Bucks West,30,0,PA,PA
+14,2026-11-20,Archbishop Wood (Warminster),7,Scranton Preparatory,49,0,PA,PA
+14,2026-11-20,Cardinal O'Hara (Springfield),43,Pottsgrove,3,1,PA,PA
+14,2026-11-20,West Catholic (Philadelphia),46,Upper Dauphin Area,7,1,PA,PA
 14,2026-11-20,Andrean,24,Hamilton Heights (Arcadia),7,0,IN,IN
 14,2026-11-20,Bloomington South (Bloomington),21,Cathedral (Indianapolis),24,0,IN,IN
 14,2026-11-20,Chesterton,21,Warsaw Community,45,0,IN,IN
@@ -5259,8 +5294,14 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 14,2026-11-21,Ottawa Lake Whiteford (Ottawa Lake),52,Ravenna,25,0,MI,MI
 14,2026-11-21,Novi Detroit Catholic Central (Novi),31,East Kentwood,17,0,MI,MI
 14,2026-11-21,Detroit Edison PSA Early College (Detroit),20,Lumen Christi (Jackson),29,0,MI,MI
+14,2026-11-21,Garnet Valley,41,Chester,22,0,PA,PA
+14,2026-11-21,Bishop McCort,20,Bishop Guilfoyle (Altoona),38,1,PA,PA
 14,2026-11-21,Canon McMillan,7,Central Catholic (Pittsburgh),57,1,PA,PA
+14,2026-11-21,Montour,31,New Castle (New Castle),27,1,PA,PA
 14,2026-11-21,Westinghouse (Pittsburgh),65,North Star,13,1,PA,PA
+14,2026-11-21,Punxsutawney,3,Central,28,1,PA,PA
+14,2026-11-21,Sharon (Sharon),20,Hickory (Hermitage),25,1,PA,PA
+14,2026-11-21,Northeast (Philadelphia),6,Saint Joseph's Prep (Philadelphia),20,1,PA,PA
 14,2026-11-21,Milan,38,Riverton Parke,26,0,IN,IN
 15,2026-11-27,St Edward (Lakewood),35,Pickerington North (Pickerington),7,1,,
 15,2026-11-27,Springfield (Springfield),13,Princeton (Cincinnati),20,1,,
@@ -5276,6 +5317,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 15,2026-11-27,St Henry (St Henry),0,Liberty Center (Liberty Center),17,1,,
 15,2026-11-27,Cuyahoga Heights (Cuyahoga Heights),0,Danville (Danville),32,1,,
 15,2026-11-27,Hopewell-Loudon (Bascom),0,Marion Local (Maria Stein),33,1,,
+15,2026-11-23,Mercyhurst Prep (Erie),30,Wilmington (New Wilmington),37,1,PA,PA
 15,2026-11-26,Loyola / Blakefield (Towson),8,Calvert Hall (Towson),6,0,MD,MD
 15,2026-11-27,Morgantown (Morgantown),15,George Washington (Charleston),31,0,WV,WV
 15,2026-11-27,Pendleton County,32,Wahama (Mason),15,0,WV,WV
@@ -5288,8 +5330,21 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 15,2026-11-27,Lumen Christi (Jackson),50,Almont,22,1,MI,MI
 15,2026-11-27,Beal City,35,Hudson,13,1,MI,MI
 15,2026-11-27,Orchard Lake St Mary (Orchard Lake),48,Muskegon Mona Shores (Muskegon),34,1,MI,MI
+15,2026-11-27,Spring Ford,0,Central Bucks West,34,0,PA,PA
+15,2026-11-27,Garnet Valley,14,Springfield (Delco) (Springfield),28,0,PA,PA
+15,2026-11-27,Scranton Preparatory,49,Wyomissing,0,1,PA,PA
+15,2026-11-27,Solanco,7,Twin Valley,42,1,PA,PA
+15,2026-11-27,Lampeter-Strasburg (Lancaster),7,Susquehanna Township,41,1,PA,PA
+15,2026-11-27,Mount Carmel,10,Notre Dame-Green Pond (Easton),14,1,PA,PA
+15,2026-11-27,Montgomery,14,Williams Valley,21,1,PA,PA
 15,2026-11-27,State College,27,Central Catholic (Pittsburgh),34,1,PA,PA
+15,2026-11-27,Bellefonte,7,North Pocono,42,1,PA,PA
+15,2026-11-27,Bishop Guilfoyle (Altoona),66,Steelton Highspire,50,1,PA,PA
 15,2026-11-27,Farrell (Farrell),40,Richland,14,1,PA,PA
+15,2026-11-27,Southern Lehigh,19,Imhotep Charter (Philadelphia),50,1,PA,PA
+15,2026-11-27,Cardinal O'Hara (Springfield),48,Blue Mountain,21,1,PA,PA
+15,2026-11-27,West Catholic (Philadelphia),28,Dunmore,42,1,PA,PA
+15,2026-11-27,Saint Joseph's Prep (Philadelphia),57,Nazareth,26,1,PA,PA
 15,2026-11-27,Lapel,35,South Putnam,28,1,IN,IN
 15,2026-11-27,Northridge,0,Bishop Chatard (Indianapolis),45,1,IN,IN
 15,2026-11-27,Penn (Mishawaka),35,Brownsburg,59,1,IN,IN
@@ -5298,8 +5353,15 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 15,2026-11-28,Ottawa Lake Whiteford (Ottawa Lake),24,Ithaca,49,1,MI,MI
 15,2026-11-28,Novi Detroit Catholic Central (Novi),47,Romeo,7,1,MI,MI
 15,2026-11-28,Zeeland West (Zeeland),36,Harper Woods (Harper Woods),50,1,MI,MI
+15,2026-11-28,Bishop McDevitt (Harrisburg),14,Harrisburg,7,1,PA,PA
+15,2026-11-28,Central,0,Hickory (Hermitage),28,1,PA,PA
 15,2026-11-28,Penn Trafford,14,Pine-Richland (Gibsonia),42,1,PA,PA
+15,2026-11-28,Montour,21,General McLane (Edinboro),34,1,PA,PA
+15,2026-11-28,Hopewell,21,Avonworth (Pittsburgh),14,1,PA,PA
+15,2026-11-28,Seton LaSalle,14,Bishop Canevin,42,1,PA,PA
+15,2026-11-28,Clairton (Clairton),7,Fort Cherry,20,1,PA,PA
 15,2026-11-28,Westinghouse (Pittsburgh),43,Southern Columbia,21,1,PA,PA
+15,2026-11-28,Wilmington (New Wilmington),43,Port Allegany (Port Allegany),34,1,PA,PA
 15,2026-11-28,Andrean,7,Tri-West Hendricks,14,1,IN,IN
 15,2026-11-28,South Adams (Berne),42,Milan,35,1,IN,IN
 15,2026-11-28,Warsaw Community,21,Cathedral (Indianapolis),28,1,IN,IN
@@ -5307,15 +5369,31 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-04,Princeton (Cincinnati),31,St Edward (Lakewood),30,1,,
 16,2026-12-03,Bishop Watterson (Columbus),54,Anderson (Cincinnati),20,1,,
 16,2026-12-04,Tippecanoe (Tipp City),31,Ursuline (Youngstown),21,1,,
+16,2026-12-05,Indian Valley (Gnadenhutten),34,Shelby (Shelby),20,1,,
 16,2026-12-04,Perry (Perry),7,Ironton (Ironton),31,1,,
+16,2026-12-05,South Range (Canfield),0,Liberty Center (Liberty Center),35,1,,
 16,2026-12-05,Marion Local (Maria Stein),38,Danville (Danville),0,1,,
 16,2026-12-04,Martinsburg (Martinsburg),35,George Washington (Charleston),7,1,WV,WV
 16,2026-12-04,South Charleston,28,Herbert Hoover (Elkview),70,1,WV,WV
 16,2026-12-04,Beechwood (Fort Mitchell),49,Owensboro Catholic (Owensboro),7,1,KY,KY
 16,2026-12-04,Covington Catholic (Park Hills),27,Highlands (Fort Thomas),41,1,KY,KY
 16,2026-12-04,Kentucky Country Day (Louisville),14,Pikeville (Pikeville),28,1,KY,KY
+16,2026-12-04,North Pocono,34,General McLane (Edinboro),7,1,PA,PA
+16,2026-12-04,Scranton Preparatory,25,Notre Dame-Green Pond (Easton),32,1,PA,PA
+16,2026-12-04,Susquehanna Township,0,Cardinal O'Hara (Springfield),21,1,PA,PA
+16,2026-12-04,Bishop Guilfoyle (Altoona),42,Williams Valley,13,1,PA,PA
 16,2026-12-04,Pine-Richland (Gibsonia),59,Twin Valley,20,1,PA,PA
 16,2026-12-04,Wilmington (New Wilmington),7,Fort Cherry,28,1,PA,PA
 16,2026-12-04,Imhotep Charter (Philadelphia),26,Springfield (Delco) (Springfield),14,1,PA,PA
 16,2026-12-04,Hilton (Hilton),28,Somers (Lincolndale),27,1,NY,NY
 16,2026-12-04,Tuckahoe (Eastchester),7,Dolgeville,34,1,NY,NY
+16,2026-12-05,Bluefield,35,Frankfort (Ridgeley),14,1,WV,WV
+16,2026-12-05,Pendleton County,35,Tug Valley (Williamson),49,1,WV,WV
+16,2026-12-05,Lexington Catholic (Lexington),10,Christian Academy-Louisville (Louisville),42,1,KY,KY
+16,2026-12-05,Owensboro (Owensboro),38,Pulaski County,31,1,KY,KY
+16,2026-12-05,Trinity (Louisville),45,DuPont Manual,7,1,KY,KY
+16,2026-12-05,Central Bucks West,11,Saint Joseph's Prep (Philadelphia),45,1,PA,PA
+16,2026-12-05,Bishop McDevitt (Harrisburg),16,Central Catholic (Pittsburgh),59,1,PA,PA
+16,2026-12-05,Farrell (Farrell),12,Bishop Canevin,21,1,PA,PA
+16,2026-12-05,Westinghouse (Pittsburgh),12,Dunmore,13,1,PA,PA
+16,2026-12-05,Hickory (Hermitage),35,Hopewell,49,1,PA,PA
