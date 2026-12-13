@@ -30,6 +30,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 1,2026-08-20,Gamble Montessori (Cincinnati),50,Stivers (Dayton),6,0,,
 1,2026-08-20,Brentwood Academy (Brentwood),20,Baylor (Chattanooga),38,0,TN,TN
 1,2026-08-20,Marietta (Marietta),24,NFL Academy (Loughborough),44,0,GA,UK
+1,2026-08-20,Middle Creek (Apex),42,Fuquay-Varina (Fuquay-Varina),18,0,NC,NC
 1,2026-08-21,Ada (Ada),30,Upper Scioto Valley (McGuffey),0,0,,
 1,2026-08-21,Africentric Early College (Columbus),6,Groveport Madison (Groveport),14,0,,
 1,2026-08-21,Alexander (Albany),47,Miller (Corning),14,0,,
@@ -376,6 +377,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 1,2026-08-21,Mountain Ridge (Herriman),42,Lehi,0,0,UT,UT
 1,2026-08-21,Venice (Venice),42,Rabun Gap - Nacoochee (Rabun Gap),40,0,FL,GA
 1,2026-08-21,St John Bosco (Bellflower),28,Bishop Gorman (Las Vegas),38,0,CA,NV
+1,2026-08-21,Weddington (Matthews),49,Mooresville (Mooresville),17,0,NC,NC
 1,2026-08-21,Tafuna (Tafuna),38,Mojave (North Las Vegas),0,0,AS,NV
 1,2026-08-21,Kubasaki (Okinawa),12,Kadena (Okinawa),14,0,JAPAN,JAPAN
 1,2026-08-21,Universidad Autonoma de Nuevo Leon (San Nicolás de los Garza),28,Cornerstone Christian (San Antonio),62,0,MEXICO,TX
@@ -409,6 +411,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 1,2026-08-22,Oakland (Murfreesboro),56,Christ Presbyterian Academy (Nashville),7,0,TN,TN
 1,2026-08-22,Riverdale,14,Knoxville Catholic,19,0,TN,TN
 1,2026-08-22,Orem,14,Skyridge (Lehi),21,0,UT,UT
+1,2026-08-22,W. A. Hough (Cornelius),15,Northwestern (Rock Hill),10,0,NC,SC
 1,2026-08-22,James B. Dudley (Greensboro),6,Cardinal Gibbons (Raleigh),45,0,NC,NC
 2,2026-08-27,Deer Park (Cincinnati),50,Shroder (Cincinnati),8,0,,
 2,2026-08-27,Perkins (Sandusky),58,Scott (Toledo),6,0,,
@@ -869,6 +872,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 2,2026-08-28,Panguitch,52,Monument Valley,14,0,UT,UT
 2,2026-08-28,Horizon (Winter Garden),0,West Orange (Winter Garden),53,0,FL,FL
 2,2026-08-28,Rabun Gap - Nacoochee (Rabun Gap),15,Brownsburg,31,0,GA,IN
+2,2026-08-28,Weddington (Matthews),35,Myers Park (Charlotte),14,0,NC,NC
+2,2026-08-28,Willow Spring (Fuquay-Varina),7,Middle Creek (Apex),66,0,NC,NC
 2,2026-08-28,Tafuna (Tafuna),0,Liberty (Henderson),42,0,AS,NV
 2,2026-08-28,Kubasaki (Okinawa),7,Kinnick (Yokosuka),54,0,JAPAN,JAPAN
 2,2026-08-28,NFL Academy (Loughborough),28,Archbishop Hoban (Akron),13,0,UK,
@@ -1358,6 +1363,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 3,2026-09-04,ALA - Queen Creek (Queen Creek),12,Lehi,27,0,AZ,UT
 3,2026-09-04,Wekiva (Apopka),6,West Orange (Winter Garden),59,0,FL,FL
 3,2026-09-04,Cardinal Gibbons (Raleigh),31,Southern Durham (Durham),20,0,NC,NC
+3,2026-09-04,Garner Magnet (Garner),42,Middle Creek (Apex),31,0,NC,NC
+3,2026-09-04,Monroe (Monroe),7,Weddington (Matthews),31,0,NC,NC
+3,2026-09-04,Providence Day School (Charlotte),3,W. A. Hough (Cornelius),30,0,NC,NC
 3,2026-09-04,"American School in Japan (Chōfu, Tokyo)",26,Humphreys (Pyeongtaek),23,0,JAPAN,SOUTH KOREA
 3,2026-09-04,NFL Academy (Loughborough),16,Massillon Washington (Massillon),21,0,UK,
 3,2026-09-05,Adena (Frankfort),54,Landmark Eagles (club) (Cincinnati),8,0,,
@@ -1413,6 +1421,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 4,2026-09-10,Dunbar (Washington),6,Dunbar (Baltimore),34,1,DC,MD
 4,2026-09-10,Cornerstone Christian (San Antonio),42,Parish Episcopal (Dallas),16,0,TX,TX
 4,2026-09-10,Ocoee (Ocoee),12,West Orange (Winter Garden),13,0,FL,FL
+4,2026-09-10,Crest (Shelby),21,Weddington (Matthews),35,0,NC,NC
 4,2026-09-10,Southeast Raleigh (Raleigh),21,Cardinal Gibbons (Raleigh),23,0,NC,NC
 4,2026-09-11,Adena (Frankfort),41,Paint Valley (Bainbridge),7,0,,
 4,2026-09-11,Africentric Early College (Columbus),36,Briggs (Columbus),6,0,,
@@ -1832,6 +1841,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 4,2026-09-11,Huron Heights (Newmarket),0,Zeeland West (Zeeland),24,0,ON,MI
 4,2026-09-11,Lehi,28,Weber,14,0,UT,UT
 4,2026-09-11,Milton (Milton),42,Battle Ground Academy (Franklin),21,0,GA,TN
+4,2026-09-11,W. A. Hough (Cornelius),49,Mooresville (Mooresville),10,0,NC,NC
 4,2026-09-11,Kubasaki (Okinawa),12,Kadena (Okinawa),18,0,JAPAN,JAPAN
 4,2026-09-12,Cuyahoga Valley Christian Academy (Cuyahoga Falls),34,Garfield (Akron),0,0,,
 4,2026-09-12,Danbury (Lakeside),60,Kennedy Catholic (Hermitage),6,0,,PA
@@ -2308,8 +2318,10 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 5,2026-09-18,Bishop Gorman (Las Vegas),25,Mater Dei (Santa Ana),8,0,NV,CA
 5,2026-09-18,West Orange (Winter Garden),36,Lake Mary (Lake Mary),13,0,FL,FL
 5,2026-09-18,Benedictine Military School (Savannah),7,McDonogh School (Owings Mills),28,0,GA,MD
+5,2026-09-18,Charlotte Catholic (Charlotte),7,Weddington (Matthews),37,0,NC,NC
 5,2026-09-18,Mallard Creek (Charlotte),38,McCallie,0,0,NC,TN
 5,2026-09-18,Cardinal Gibbons (Raleigh),14,Archbishop Hoban (Akron),19,0,NC,
+5,2026-09-18,Middle Creek (Apex),35,Junius H. Rose (Greenville),36,0,NC,NC
 5,2026-09-18,Millard South (Omaha),55,Cardinal Ritter (St Louis),40,0,NE,MO
 5,2026-09-18,Providence Day School (Charlotte),17,Rabun Gap - Nacoochee (Rabun Gap),14,0,NC,GA
 5,2026-09-19,Cardinal Mooney (Youngstown),34,Buchtel (Akron),0,0,,
@@ -2331,6 +2343,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 5,2026-09-19,Salem,30,Madison Consolidated,10,0,IN,IN
 5,2026-09-19,Indianapolis Crimson Knights (club),0,Grand Valley Patriots (club),26,0,IN,MI
 5,2026-09-19,Kosciusko Thunder (club),48,Waldron,20,0,IN,IN
+5,2026-09-19,Green Run,0,W. A. Hough (Cornelius),45,0,VA,NC
 5,2026-09-19,Friendship Collegiate (Washington),26,St Georges Tech (Middletown),6,0,DC,DE
 5,2026-09-19,Bishop Timon - St Jude (Buffalo),0,St Francis (Hamburg),41,0,NY,NY
 5,2026-09-19,Canisius (Buffalo),7,Martinsburg (Martinsburg),35,0,NY,WV
@@ -2784,6 +2797,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 6,2026-09-25,Lehi,22,Herriman (Herriman),20,0,UT,UT
 6,2026-09-25,West Orange (Winter Garden),6,Edgewater (Orlando),31,0,FL,FL
 6,2026-09-25,Rabun Gap - Nacoochee (Rabun Gap),31,Ambassador Christian (Huntersville),6,0,GA,NC
+6,2026-09-25,Weddington (Matthews),42,Sun Valley (Monroe),0,0,NC,NC
+6,2026-09-25,W. A. Hough (Cornelius),44,West Mecklenberg (Charlotte),0,0,NC,NC
+6,2026-09-25,Hoke County (Raeford),15,Middle Creek (Apex),40,0,NC,NC
 6,2026-09-25,Kubasaki (Okinawa),20,"American School in Japan (Chōfu, Tokyo)",30,0,JAPAN,JAPAN
 6,2026-09-25,Kadena (Okinawa),20,Kinnick (Yokosuka),42,0,JAPAN,JAPAN
 6,2026-09-26,Bedford (Bedford),66,John F Kennedy (Cleveland),0,0,,
@@ -3261,7 +3277,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 7,2026-10-02,Naperville Central (Naperville),13,Cardinal Ritter (St Louis),28,0,IL,MO
 7,2026-10-02,Lehi,20,American Fork,19,0,UT,UT
 7,2026-10-02,Rabun Gap - Nacoochee (Rabun Gap),28,Christian Brothers,27,0,GA,MO
+7,2026-10-02,Marvin Ridge (Waxhaw),3,Weddington (Matthews),42,0,NC,NC
 7,2026-10-02,Cardinal Gibbons (Raleigh),63,Felton Grove (Apex),0,0,NC,NC
+7,2026-10-02,Middle Creek (Apex),53,Sanderson (Raleigh),26,0,NC,NC
 7,2026-10-02,Humphreys (Pyeongtaek),31,Kinnick (Yokosuka),29,0,SOUTH KOREA,JAPAN
 7,2026-10-02,"American School in Japan (Chōfu, Tokyo)",14,Kadena (Okinawa),15,0,JAPAN,JAPAN
 7,2026-10-02,Lakenheath (Brandon),14,Stuttgart (Böblingen),49,0,UK,GERMANY
@@ -3724,7 +3742,10 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 8,2026-10-09,Cornerstone Christian (San Antonio),35,Massillon Washington (Massillon),21,0,TX,
 8,2026-10-09,Pinecrest Academy of Nevada Sloan Canyon (Henderson),3,Bishop Gorman (Las Vegas),48,0,NV,NV
 8,2026-10-09,West Orange (Winter Garden),44,Dr. Phillips (Orlando),27,0,FL,FL
+8,2026-10-09,Garinger (Charlotte),0,W. A. Hough (Cornelius),72,0,NC,NC
 8,2026-10-09,Cardinal Gibbons (Raleigh),35,Holly Springs (Holly Springs),0,0,NC,NC
+8,2026-10-09,Cuthbertson (Waxhaw),0,Weddington (Matthews),56,0,NC,NC
+8,2026-10-09,Middle Creek (Apex),50,Felton Grove (Apex),15,0,NC,NC
 8,2026-10-10,Bethel (Tipp City),42,Lehman Catholic (Sidney),12,0,,
 8,2026-10-10,Brooklyn (Brooklyn),32,Trinity (Garfield Heights),28,0,,
 8,2026-10-10,East (Akron),60,North (Akron),0,0,,
@@ -4192,6 +4213,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 9,2026-10-16,Huron Heights (Newmarket),27,River Rouge (River Rouge),17,0,ON,MI
 9,2026-10-16,Sports Leadership and Management Academy (Henderson),0,Bishop Gorman (Las Vegas),69,0,NV,NV
 9,2026-10-16,Rabun Gap - Nacoochee (Rabun Gap),28,Christ School (Arden),6,0,GA,NC
+9,2026-10-16,Weddington (Matthews),42,Porter Ridge (Indian Trail),0,0,NC,NC
+9,2026-10-16,W. A. Hough (Cornelius),0,South Mecklenberg (Charlotte),47,0,NC,NC
 9,2026-10-16,Middle Creek (Apex),27,Cardinal Gibbons (Raleigh),21,0,NC,NC
 9,2026-10-17,Buckeye Trail (Lore City),32,Tuscarawas Central Catholic (New Philadelphia),6,0,,
 9,2026-10-17,Chalker (Southington),14,St Mary Central Catholic (Sandusky),18,0,,
@@ -4664,7 +4687,10 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 10,2026-10-23,St Andrew's College (Aurora),7,St Francis (Hamburg),42,0,ON,NY
 10,2026-10-23,Huron Heights (Newmarket),7,Detroit Cass Tech (Detroit),30,0,ON,MI
 10,2026-10-23,Olympia (Orlando),3,West Orange (Winter Garden),34,0,FL,FL
+10,2026-10-23,Myers Park (Charlotte),0,W. A. Hough (Cornelius),35,0,NC,NC
+10,2026-10-23,Weddington (Matthews),55,Piedmont (Monroe),7,0,NC,NC
 10,2026-10-23,Cardinal Gibbons (Raleigh),50,Sanderson (Raleigh),12,0,NC,NC
+10,2026-10-23,Cary (Cary),0,Middle Creek (Apex),56,0,NC,NC
 10,2026-10-23,Cabarrus (Cannon/Concord co-op),20,Rabun Gap - Nacoochee (Rabun Gap),52,0,NC,GA
 10,2026-10-24,Buchtel (Akron),6,East (Akron),26,0,,
 10,2026-10-24,Canton McKinley (Canton),0,Massillon Washington (Massillon),31,0,,
@@ -4892,7 +4918,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 11,2026-10-30,Huron Heights (Newmarket),7,Martinsburg (Martinsburg),49,0,ON,WV
 11,2026-10-30,Mater Academy East (Las Vegas),7,Bishop Gorman (Las Vegas),50,0,NV,NV
 11,2026-10-30,West Orange (Winter Garden),25,Jones (Orlando),24,0,FL,FL
+11,2026-10-30,W. A. Hough (Cornelius),49,Hopewell (Huntersville),0,0,NC,NC
 11,2026-10-30,Cary (Cary),7,Cardinal Gibbons (Raleigh),43,0,NC,NC
+11,2026-10-30,Holly Springs (Holly Springs),14,Middle Creek (Apex),39,0,NC,NC
 11,2026-10-30,AZ Compass Prep (Chandler),25,Cornerstone Christian (San Antonio),41,0,AZ,TX
 11,2026-10-31,Chalker (Southington),20,St Mary Central Catholic (Sandusky),49,0,,
 11,2026-10-31,Plymouth (Plymouth),8,St Joseph Central Catholic (Fremont),40,0,,
@@ -5215,6 +5243,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,Middletown (Middletown),28,Appoquinimink (Middletown),14,0,DE,DE
 13,2026-11-13,Legacy Sport Sciences (Spring),13,Cornerstone Christian (San Antonio),46,0,TX,TX
 13,2026-11-13,Dr. Phillips (Orlando),20,West Orange (Winter Garden),19,0,FL,FL
+13,2026-11-13,Porter Ridge (Indian Trail),7,Weddington (Matthews),56,0,NC,NC
+13,2026-11-13,Palisades (Charlotte),14,W. A. Hough (Cornelius),50,0,NC,NC
+13,2026-11-13,Seventy-First (Fayetteville),26,Middle Creek (Apex),35,0,NC,NC
 13,2026-11-13,Southeast Raleigh (Raleigh),6,Cardinal Gibbons (Raleigh),37,0,NC,NC
 13,2026-11-14,Clay-Battelle (Blacksville),6,Sherman (Seth),34,0,WV,WV
 13,2026-11-14,Webster County,36,East Hardy (Baker),50,0,WV,WV
@@ -5324,6 +5355,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 14,2026-11-20,Susan Wagner (Staten Island),12,Eagle Academy for Young Men II (Brooklyn),52,0,NY,NY
 14,2026-11-20,Salem (Salem),6,Arthur P Schalick (Pittsgrove),21,0,NJ,NJ
 14,2026-11-20,Cardinal Gibbons (Raleigh),48,Garner Magnet (Garner),33,0,NC,NC
+14,2026-11-20,East Forsyth (Kernersville),7,Weddington (Matthews),33,0,NC,NC
+14,2026-11-20,Middle Creek (Apex),27,Junius H. Rose (Greenville),25,0,NC,NC
+14,2026-11-20,West Forsyth (Clemmons),21,W. A. Hough (Cornelius),63,0,NC,NC
 14,2026-11-21,Huntington (Huntington),31,University (Morgantown),24,0,WV,WV
 14,2026-11-21,Spring Valley (Huntington),21,Herbert Hoover (Elkview),49,0,WV,WV
 14,2026-11-21,Spring Mills (Martinsburg),0,George Washington (Charleston),49,0,WV,WV
@@ -5395,7 +5429,10 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 15,2026-11-27,Lapel,35,South Putnam,28,1,IN,IN
 15,2026-11-27,Northridge,0,Bishop Chatard (Indianapolis),45,1,IN,IN
 15,2026-11-27,Penn (Mishawaka),35,Brownsburg,59,1,IN,IN
+15,2026-11-27,Julius L. Chambers / Vance (Charlotte),0,W. A. Hough (Cornelius),35,0,NC,NC
 15,2026-11-27,Cardinal Gibbons (Raleigh),13,Clayton (Clayton),0,0,NC,NC
+15,2026-11-27,Middle Creek (Apex),46,Scotland (Laurinburg),34,0,NC,NC
+15,2026-11-27,Ronald W. Reagan (Pfafftown),0,Weddington (Matthews),42,0,NC,NC
 15,2026-11-28,Huntington (Huntington),7,Martinsburg (Martinsburg),56,0,WV,WV
 15,2026-11-28,Frankenmuth,40,Grand Rapids West Catholic (Grand Rapids),42,1,MI,MI
 15,2026-11-28,Ottawa Lake Whiteford (Ottawa Lake),24,Ithaca,49,1,MI,MI
@@ -5430,7 +5467,11 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-05,Marion Local (Maria Stein),38,Danville (Danville),0,1,,
 16,2026-12-03,Medford,32,Tipton,24,1,OK,OK
 16,2026-12-03,Pond Creek-Hunter,6,Davenport,22,1,OK,OK
+16,2026-12-03,Eastside (Gainesville),35,Suwannee (Live Oak),14,1,FL,FL
+16,2026-12-03,Park Vista (Lake Worth),7,Lake Howell (Winter Park),44,1,FL,FL
 16,2026-12-03,Cardinal Gibbons (Raleigh),27,Cleveland (Clayton),15,0,NC,NC
+16,2026-12-03,Lake Norman (Mooresville),7,Weddington (Matthews),31,0,NC,NC
+16,2026-12-03,Middle Creek (Apex),34,Northern Nash (Rocky Mount),14,0,NC,NC
 16,2026-12-04,Martinsburg (Martinsburg),35,George Washington (Charleston),7,1,WV,WV
 16,2026-12-04,South Charleston,28,Herbert Hoover (Elkview),70,1,WV,WV
 16,2026-12-04,Beechwood (Fort Mitchell),49,Owensboro Catholic (Owensboro),7,1,KY,KY
@@ -5447,6 +5488,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-04,Dolgeville,34,Tuckahoe (Eastchester),7,1,NY,NY
 16,2026-12-04,Jenks,42,Broken Arrow,19,1,OK,OK
 16,2026-12-04,Hollis,34,Dewar,28,1,OK,OK
+16,2026-12-04,Holy Trinity Episcopal Academy (Melbourne),17,Jay (Jay),22,1,FL,FL
+16,2026-12-04,South Broward (Hollywood),17,Windermere Preparatory School (Windermere),37,1,FL,FL
 16,2026-12-05,Bluefield,35,Frankfort (Ridgeley),14,1,WV,WV
 16,2026-12-05,Pendleton County,35,Tug Valley (Williamson),49,1,WV,WV
 16,2026-12-05,Lexington Catholic (Lexington),10,Christian Academy-Louisville (Louisville),42,1,KY,KY
@@ -5461,19 +5504,72 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-05,Christian Brothers Academy - Syracuse (Syracuse),21,Christian Brothers Academy - Albany (Albany),42,1,NY,NY
 16,2026-12-05,Maine-Endwell,40,Glens Falls (Glens Falls),20,1,NY,NY
 16,2026-12-05,Chenango Forks,42,Bronxville (Bronxville),21,1,NY,NY
+16,2026-12-05,Chaminade-Madonna College Prep (Hollywood),17,Christopher Columbus (Miami),20,1,FL,FL
+16,2026-12-05,West Boca Raton (Boca Raton),31,Lakeland (Lakeland),28,1,FL,FL
 16,2026-12-06,Erasmus Hall Campus (Brooklyn),2,Eagle Academy for Young Men II (Brooklyn),42,1,NY,NY
 16,2026-12-07,Piedmont,7,Choctaw (Choctaw),61,1,OK,OK
 16,2026-12-07,Sallisaw,23,Broken Bow,39,1,OK,OK
+16,2026-12-09,True North Classical Academy (Miami),13,Carrollwood Day School (Tampa),35,1,FL,FL
 16,2026-12-10,North Pocono,21,Cardinal O'Hara (Springfield),28,1,PA,PA
 16,2026-12-10,Fort Cherry,14,Bishop Guilfoyle (Altoona),21,1,PA,PA
 16,2026-12-10,Elgin (Elgin),23,Carl Albert (Midwest City),24,1,OK,OK
 16,2026-12-10,Mt. Saint Mary,7,Sulphur,49,1,OK,OK
+16,2026-12-10,Kaplan,7,St James,42,1,LA,LA
+16,2026-12-10,Homer,12,East Feliciana (Jackson),40,1,LA,LA
+16,2026-12-10,Ouachita Christian,57,Kentwood,8,1,LA,LA
+16,2026-12-10,Bolles School (Jacksonville),33,The First Academy (Orlando),31,1,FL,FL
+16,2026-12-10,Vanguard (Ocala),6,St. Augustine (St. Augustine),38,1,FL,FL
+16,2026-12-10,W. A. Hough (Cornelius),37,John T. Hoggard (Wilmington),16,1,NC,NC
+16,2026-12-10,Robbinsville (Robbinsville),28,Northside (Pinetown),21,1,NC,NC
 16,2026-12-11,Pine-Richland (Gibsonia),17,Imhotep Charter (Philadelphia),40,1,PA,PA
 16,2026-12-11,Bishop Canevin,48,Dunmore,21,1,PA,PA
+16,2026-12-11,William Byrd,6,Liberty Christian Academy (Lynchburg),48,1,VA,VA
+16,2026-12-11,Jefferson Forest,33,Varina (Henrico),56,1,VA,VA
+16,2026-12-11,Bloomfield (Bloomfield),22,North Branford (North Branford),34,1,CT,CT
+16,2026-12-11,New Canaan (New Canaan),32,Fairfield Ludlowe (Fairfield),13,1,CT,CT
 16,2026-12-11,Fairview,34,Pawhuska,19,1,OK,OK
 16,2026-12-11,Talihina,40,Konawa,18,1,OK,OK
+16,2026-12-11,Westgate,12,Neville (Monroe),27,1,LA,LA
+16,2026-12-11,University Lab (Baton Rouge),28,Calvary Baptist Academy (Shreveport),49,1,LA,LA
+16,2026-12-11,Madison Prep (Baton Rouge),14,Archbishop Shaw,6,1,LA,LA
+16,2026-12-11,Bishop Verot (Fort Myers),18,Cardinal Mooney (Sarasota),55,1,FL,FL
+16,2026-12-11,DeLand (DeLand),54,Vero Beach (Vero Beach),34,1,FL,FL
+16,2026-12-11,St Vincent de Paul (Petaluma),28,Xavier Prep (Palm Desert),7,1,CA,CA
+16,2026-12-11,Archbishop Riordan (San Francisco),52,Downey,34,1,CA,CA
+16,2026-12-11,The King's Academy (Sunnyvale),35,Valley Center,14,1,CA,CA
+16,2026-12-11,Junipero Serra (San Mateo),45,Cathedral Catholic (San Diego),22,1,CA,CA
+16,2026-12-11,Soquel (Soquel),34,Millikan (Long Beach),19,1,CA,CA
+16,2026-12-11,Twelve Bridges (Lincoln),16,Redwood (Visalia),31,1,CA,CA
+16,2026-12-11,Stuart W. Cramer (Belmont),7,Reidsville (Reidsville),33,1,NC,NC
+16,2026-12-11,T.C. Roberson (Asheville),20,Middle Creek (Apex),23,1,NC,NC
 16,2026-12-12,Central Catholic (Pittsburgh),14,Saint Joseph's Prep (Philadelphia),17,1,PA,PA
 16,2026-12-12,Hopewell,48,Notre Dame-Green Pond (Easton),20,1,PA,PA
+16,2026-12-12,Buffalo Gap,28,Chilhowie,29,1,VA,VA
+16,2026-12-12,James Madison (Vienna),21,South County (Lorton),38,1,VA,VA
+16,2026-12-12,Maury,28,Green Run,13,1,VA,VA
+16,2026-12-12,Strasburg (Strasburg),42,Graham (Bluefield),35,1,VA,VA
+16,2026-12-12,Berlin (Berlin),7,Daniel Hand (Madison),27,1,CT,CT
+16,2026-12-12,Pomperaug (Southbury),0,St. Joseph (Trumbull),53,1,CT,CT
+16,2026-12-12,Lyman Hall (Wallingford),25,Masuk (Monroe),22,1,CT,CT
+16,2026-12-12,Staples (Westport),7,Greenwich (Greenwich),24,1,CT,CT
+16,2026-12-12,Bauxite (Bauxite),28,Stuttgart (Stuttgart),50,1,AR,AR
+16,2026-12-12,Walnut Ridge (Walnut Ridge),48,Atkins (Atkins),20,1,AR,AR
 16,2026-12-12,Community Christian (Norman),27,Davis,55,1,OK,OK
 16,2026-12-12,Lincoln Christian,29,Washington,7,1,OK,OK
-16,2026-12-12,Cardinal Gibbons (Raleigh),0,Weddington (Matthews),21,1,NC,NC
+16,2026-12-12,Catholic (Baton Rouge),41,Alexandria (Alexandria),34,1,LA,LA
+16,2026-12-12,Destrehan,7,Ruston (Ruston),45,1,LA,LA
+16,2026-12-12,Armwood (Seffner),12,Mandarin (Jacksonville),34,1,FL,FL
+16,2026-12-12,West Boca Raton (Boca Raton),10,Christopher Columbus (Miami),14,1,FL,FL
+16,2026-12-12,De La Salle (Concord),28,St John Bosco (Bellflower),69,1,CA,CA
+16,2026-12-12,Alhambra (Martinez),35,San Gabriel (San Gabriel),16,1,CA,CA
+16,2026-12-12,Willow Glen (San Jose),55,Artesia (Lakewood),36,1,CA,CA
+16,2026-12-12,McLane (Fresno),23,Hamilton (Los Angeles),21,1,CA,CA
+16,2026-12-12,Lassen (Susanville),35,Marquez (Huntington Park),0,1,CA,CA
+16,2026-12-12,Del Oro (Loomis),13,Long Beach Polytechnic (Long Beach),34,1,CA,CA
+16,2026-12-12,Woodcreek (Roseville),31,Aquinas (San Bernardino),24,1,CA,CA
+16,2026-12-12,Calaveras,63,University City (San Diego),56,1,CA,CA
+16,2026-12-12,Hilmar,28,Saint Augustine (San Diego),36,1,CA,CA
+16,2026-12-12,Weddington (Matthews),21,Cardinal Gibbons (Raleigh),0,1,NC,NC
+16,2026-12-12,Corvian Community School (Charlotte),35,Tarboro (Tarboro),18,1,NC,NC
+16,2026-12-12,Crest (Shelby),42,Northside (Jacksonville),22,1,NC,NC
+16,2026-12-12,Shelby (Shelby),41,Eastern Randolph (Ramseur),14,1,NC,NC
