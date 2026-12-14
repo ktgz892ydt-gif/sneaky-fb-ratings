@@ -5465,6 +5465,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-04,Perry (Perry),7,Ironton (Ironton),31,1,,
 16,2026-12-05,South Range (Canfield),0,Liberty Center (Liberty Center),35,1,,
 16,2026-12-05,Marion Local (Maria Stein),38,Danville (Danville),0,1,,
+16,2026-12-03,Corning (Corning),36,Lafayette County (Stamps),12,1,AR,AR
 16,2026-12-03,Medford,32,Tipton,24,1,OK,OK
 16,2026-12-03,Pond Creek-Hunter,6,Davenport,22,1,OK,OK
 16,2026-12-03,Eastside (Gainesville),35,Suwannee (Live Oak),14,1,FL,FL
@@ -5486,6 +5487,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-04,Imhotep Charter (Philadelphia),26,Springfield (Delco) (Springfield),14,1,PA,PA
 16,2026-12-04,Hilton (Hilton),28,Somers (Lincolndale),27,1,NY,NY
 16,2026-12-04,Dolgeville,34,Tuckahoe (Eastchester),7,1,NY,NY
+16,2026-12-04,Des Arc (Des Arc),30,Baptist Prep (Little Rock),28,1,AR,AR
+16,2026-12-04,Searcy (Searcy),63,Benton (Benton),41,1,AR,AR
 16,2026-12-04,Jenks,42,Broken Arrow,19,1,OK,OK
 16,2026-12-04,Hollis,34,Dewar,28,1,OK,OK
 16,2026-12-04,Holy Trinity Episcopal Academy (Melbourne),17,Jay (Jay),22,1,FL,FL
@@ -5504,6 +5507,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-05,Christian Brothers Academy - Syracuse (Syracuse),21,Christian Brothers Academy - Albany (Albany),42,1,NY,NY
 16,2026-12-05,Maine-Endwell,40,Glens Falls (Glens Falls),20,1,NY,NY
 16,2026-12-05,Chenango Forks,42,Bronxville (Bronxville),21,1,NY,NY
+16,2026-12-05,Har-Ber (Springdale),14,Bentonville (Bentonville),21,1,AR,AR
+16,2026-12-05,Joe T Robinson (Little Rock),28,Greenwood (Greenwood),27,1,AR,AR
 16,2026-12-05,Chaminade-Madonna College Prep (Hollywood),17,Christopher Columbus (Miami),20,1,FL,FL
 16,2026-12-05,West Boca Raton (Boca Raton),31,Lakeland (Lakeland),28,1,FL,FL
 16,2026-12-06,Erasmus Hall Campus (Brooklyn),2,Eagle Academy for Young Men II (Brooklyn),42,1,NY,NY
