@@ -4750,6 +4750,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 10,2026-10-23,Weddington (Matthews),55,Piedmont (Monroe),7,0,NC,NC
 10,2026-10-23,Cardinal Gibbons (Raleigh),50,Sanderson (Raleigh),12,0,NC,NC
 10,2026-10-23,Cary (Cary),0,Middle Creek (Apex),56,0,NC,NC
+10,2026-10-23,Walthill (Walthill),64,Marty,14,0,NE,SD
+10,2026-10-23,Tiospa Zina,40,Lower Brule,34,0,SD,SD
+10,2026-10-23,Cheyenne-Eagle Butte/Tiospaye Topa (co-op),18,Lakota Tech,52,0,SD,SD
 10,2026-10-23,Cabarrus (Cannon/Concord co-op),20,Rabun Gap - Nacoochee (Rabun Gap),52,0,NC,GA
 10,2026-10-24,Buchtel (Akron),6,East (Akron),26,0,,
 10,2026-10-24,Canton McKinley (Canton),0,Massillon Washington (Massillon),31,0,,
@@ -4990,7 +4993,10 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 11,2026-10-30,W. A. Hough (Cornelius),49,Hopewell (Huntersville),0,0,NC,NC
 11,2026-10-30,Cary (Cary),7,Cardinal Gibbons (Raleigh),43,0,NC,NC
 11,2026-10-30,Holly Springs (Holly Springs),14,Middle Creek (Apex),39,0,NC,NC
+11,2026-10-30,Walthill (Walthill),6,Dupree/Takini (co-op),62,0,NE,SD
 11,2026-10-30,AZ Compass Prep (Chandler),25,Cornerstone Christian (San Antonio),41,0,AZ,TX
+11,2026-10-30,Lakota Tech,12,Todd County,62,0,SD,SD
+11,2026-10-30,Tiospa Zina,0,White River,52,0,SD,SD
 11,2026-10-30,Providence Day School (Charlotte),37,Charlotte Country Day School (Charlotte),0,0,NC,NC
 11,2026-10-31,Chalker (Southington),20,St Mary Central Catholic (Sandusky),49,0,,
 11,2026-10-31,Plymouth (Plymouth),8,St Joseph Central Catholic (Fremont),40,0,,
@@ -5194,6 +5200,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 12,2026-11-06,Metrolina Christian (Indian Trail),14,Providence Day School (Charlotte),51,0,NC,NC
 12,2026-11-06,Charlotte Country Day School (Charlotte),0,Rabun Gap - Nacoochee (Rabun Gap),38,0,NC,GA
 12,2026-11-06,Charlotte Latin School (Charlotte),21,Christ School (Arden),41,0,NC,NC
+12,2026-11-06,Winnebago (Winnebago),50,Todd County,26,1,NE,SD
+12,2026-11-06,White River,34,Dupree/Takini (co-op),36,1,SD,SD
 12,2026-11-07,St Joseph Central Catholic (Fremont),25,St Mary Central Catholic (Sandusky),35,1,,
 12,2026-11-07,Landmark Eagles (club) (Cincinnati),39,Osceola Grace (club) (Elkhart),74,0,,IN
 12,2026-11-07,Linsly (Wheeling),14,Wyoming Seminary,28,0,WV,PA
@@ -5266,6 +5274,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,Toronto (Toronto),0,Danville (Danville),46,0,,
 13,2026-11-13,Minster (Minster),9,Marion Local (Maria Stein),27,0,,
 13,2026-11-13,New Bremen (New Bremen),40,Riverside (De Graff),33,0,,
+13,2026-11-12,Bennett County,12,Freeman,57,1,SD,SD
+13,2026-11-12,Platte-Geddes,6,Parkston,36,1,SD,SD
+13,2026-11-12,St. Mary's,26,Wall,48,1,SD,SD
 13,2026-11-13,Cameron (Cameron),21,Ritchie County (Ellenboro),0,0,WV,WV
 13,2026-11-13,John Marshall (Glen Dale),7,Princeton Senior (Princeton),51,0,WV,WV
 13,2026-11-13,Montcalm (Rock),14,Wheeling Central Catholic (Wheeling),55,0,WV,WV
@@ -5336,6 +5347,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,Erasmus Hall Campus (Brooklyn),34,Abraham Lincoln (Brooklyn),7,0,NY,NY
 13,2026-11-13,Middletown (Middletown),28,Appoquinimink (Middletown),14,0,DE,DE
 13,2026-11-13,Legacy Sport Sciences (Spring),13,Cornerstone Christian (San Antonio),46,0,TX,TX
+13,2026-11-13,Central Cass,28,Kindred,35,1,ND,ND
+13,2026-11-13,Bismarck Legacy,41,West Fargo,21,1,ND,ND
 13,2026-11-13,Grady (Grady),72,Mountainair (Mountainair),20,0,NM,NM
 13,2026-11-13,Cody,13,Star Valley,16,1,WY,WY
 13,2026-11-13,Cokeville,7,Big Horn,31,1,WY,WY
@@ -5346,6 +5359,11 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,Southeast Raleigh (Raleigh),6,Cardinal Gibbons (Raleigh),37,0,NC,NC
 13,2026-11-13,Christ School (Arden),17,Providence Day School (Charlotte),49,0,NC,NC
 13,2026-11-13,Hartfield Academy (Flowood),27,Jackson Preparatory School (Flowood),34,1,MS,MS
+13,2026-11-13,Lennox,0,Sioux Falls Christian,41,1,SD,SD
+13,2026-11-13,St. Thomas More,13,Elk Point-Jefferson,61,1,SD,SD
+13,2026-11-13,Watertown,21,Pierre T.F. Riggs,45,1,SD,SD
+13,2026-11-13,Langdon Area-Munich (co-op),20,Harvey/Wells County (co-op),44,1,ND,ND
+13,2026-11-13,LaMoure/Litchville-Marion (co-op),52,New Rockford-Sheyenne/Maddock (co-op),46,1,ND,ND
 13,2026-11-14,Clay-Battelle (Blacksville),6,Sherman (Seth),34,0,WV,WV
 13,2026-11-14,Webster County,36,East Hardy (Baker),50,0,WV,WV
 13,2026-11-14,Portage Central (Portage),20,East Kentwood,23,0,MI,MI
@@ -5376,6 +5394,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-14,Bellows Falls Union (Bellows Falls),46,Otter Valley (Brandon),14,1,VT,VT
 13,2026-11-14,Burr & Burton Academy (Manchester),35,St Johnsbury Academy (St. Johnsbury),14,1,VT,VT
 13,2026-11-14,Fair Haven (Fair Haven),13,Colchester (Colchester),20,1,VT,VT
+13,2026-11-14,Sioux Falls Lincoln,26,Sioux Falls Jefferson,42,1,SD,SD
 13,2026-11-14,NFL Academy (Loughborough),77,Team Austria U19,17,0,UK,SPAIN
 13,2026-11-15,Saint Joseph's Prep (Philadelphia),10,Roman Catholic (Philadelphia),7,1,PA,PA
 14,2026-11-20,Mentor (Mentor),3,St Edward (Lakewood),45,1,,
@@ -5515,6 +5534,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 14,2026-11-20,Des Moines Christian,7,Solon,27,1,IA,IA
 14,2026-11-20,Dowling Catholic (West Des Moines),31,Johnston,24,1,IA,IA
 14,2026-11-20,Spirit Lake,7,Central Lyon/George-Little Rock (co-op),13,1,IA,IA
+14,2026-11-20,East Helena (East Helena),35,Columbia Falls (Columbia Falls),9,0,MT,MT
+14,2026-11-20,Gallatin (Bozeman),6,Glacier (Kalispell),42,0,MT,MT
+14,2026-11-20,Manhattan (Manhattan),21,Huntley Project (Worden),19,0,MT,MT
 14,2026-11-20,Trinity Christian School (Fayetteville),19,Asheville School (Asheville),62,0,NC,NC
 14,2026-11-21,Landmark Eagles (club) (Cincinnati),47,Crossroads (Illinois) Crusaders (club) (Big Rock),50,1,,IL
 14,2026-11-21,Huntington (Huntington),31,University (Morgantown),24,0,WV,WV
@@ -5562,6 +5584,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 14,2026-11-21,Mater Academy East (Las Vegas),47,Galena (Reno),6,1,NV,NV
 14,2026-11-21,Tatum (Tatum),14,Fort Sumner/House (co-op),42,0,NM,NM
 14,2026-11-21,Kamehameha Schools - Kapalama,8,Kapolei,30,1,HI,HI
+14,2026-11-21,Choteau (Choteau),0,Flint Creek (co-op),44,0,MT,MT
+14,2026-11-21,Garfield County (Jordan),8,Grass Range / Winnett (co-op),52,0,MT,MT
 15,2026-11-27,St Edward (Lakewood),35,Pickerington North (Pickerington),7,1,,
 15,2026-11-27,Springfield (Springfield),13,Princeton (Cincinnati),20,1,,
 15,2026-11-27,Nordonia (Macedonia),6,Bishop Watterson (Columbus),48,1,,
@@ -5900,3 +5924,4 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-18,C. E. King (Houston),41,North Crowley (Fort Worth),24,1,TX,TX
 16,2026-12-18,Robinson (Robinson),0,Brock (Brock),41,1,TX,TX
 16,2026-12-18,Fort Bend Crawford (Rosharon),55,Mansfield Timberview (Arlington),54,1,TX,TX
+16,2026-12-19,Smithson Valley (Spring Branch),35,Lone Star (Frisco),56,1,TX,TX
