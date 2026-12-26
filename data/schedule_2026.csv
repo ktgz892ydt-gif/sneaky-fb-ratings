@@ -5,5 +5,7 @@ week,date,time,away,home,neutral,away_state,home_state
 10,2026-10-24,7pm,West Union (club) (West Union),Peebles (club) (Peebles),0,,
 11,2026-10-30,7:30pm,Greater Beckley Christian,Expression Prep Academy (Huntington),0,WV,WV
 12,2026-11-05,6:30pm,Riverdale Baptist (Upper Marlboro),St John Catholic Prep (Buckeystown),0,MD,MD
-16,2026-12-19,4pm,Stephenville (Stephenville),Lindale (Lindale),1,TX,TX
-16,2026-12-19,8pm,Katy (Katy),Allen (Allen),1,TX,TX
+14,2026-11-17,2:30pm,"St Croix Central (Kingshill, St Croix)","St Croix Educational Complex (Kingshill, St Croix)",0,VI,VI
+14,2026-11-20,5pm,"Ivanna Eudora Kean (Red Hook, St Thomas)","Charlotte Amalie (Charlotte Amalie, St Thomas)",0,VI,VI
+15,2026-11-24,2:30pm,"St Croix Educational Complex (Kingshill, St Croix)","St Croix Central (Kingshill, St Croix)",0,VI,VI
+16,2026-12-02,2:30pm,"St Croix Central (Kingshill, St Croix)","St Croix Educational Complex (Kingshill, St Croix)",0,VI,VI

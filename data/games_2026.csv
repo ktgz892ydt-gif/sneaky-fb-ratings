@@ -1377,6 +1377,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 3,2026-09-04,Garner Magnet (Garner),42,Middle Creek (Apex),31,0,NC,NC
 3,2026-09-04,Monroe (Monroe),7,Weddington (Matthews),31,0,NC,NC
 3,2026-09-04,Providence Day School (Charlotte),3,W. A. Hough (Cornelius),30,0,NC,NC
+3,2026-09-04,"Yokota (Fussa, Tokyo)",7,"Zama (Sagamihara, Kanagawa)",43,0,JAPAN,JAPAN
 3,2026-09-04,"American School in Japan (Chōfu, Tokyo)",26,Humphreys (Pyeongtaek),23,0,JAPAN,SOUTH KOREA
 3,2026-09-04,NFL Academy (Loughborough),16,Massillon Washington (Massillon),21,0,UK,
 3,2026-09-05,Adena (Frankfort),54,Landmark Eagles (club) (Cincinnati),8,0,,
@@ -3316,7 +3317,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 7,2026-10-02,Cardinal Gibbons (Raleigh),63,Felton Grove (Apex),0,0,NC,NC
 7,2026-10-02,Middle Creek (Apex),53,Sanderson (Raleigh),26,0,NC,NC
 7,2026-10-02,Humphreys (Pyeongtaek),31,Kinnick (Yokosuka),29,0,SOUTH KOREA,JAPAN
+7,2026-10-02,"Zama (Sagamihara, Kanagawa)",25,"Yokota (Fussa, Tokyo)",13,0,JAPAN,JAPAN
 7,2026-10-02,"American School in Japan (Chōfu, Tokyo)",14,Kadena (Okinawa),15,0,JAPAN,JAPAN
+7,2026-10-02,Hohenfels (Bavaria),0,Spangdahlem (Spangdahlem),30,0,GERMANY,GERMANY
 7,2026-10-02,Lakenheath (Brandon),14,Stuttgart (Böblingen),49,0,UK,GERMANY
 7,2026-10-03,Belmont (Dayton),1,Manchester (Manchester),0,0,,
 7,2026-10-03,Central Catholic (Toledo),12,Novi Detroit Catholic Central (Novi),31,0,,MI
@@ -4264,6 +4267,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 9,2026-10-16,Weddington (Matthews),42,Porter Ridge (Indian Trail),0,0,NC,NC
 9,2026-10-16,W. A. Hough (Cornelius),0,South Mecklenberg (Charlotte),47,0,NC,NC
 9,2026-10-16,Middle Creek (Apex),27,Cardinal Gibbons (Raleigh),21,0,NC,NC
+9,2026-10-16,Vilseck (Vilseck),0,Ramstein (Ramstein-Miesenbach),42,0,GERMANY,GERMANY
+9,2026-10-16,Ansbach (Ansbach),62,Spangdahlem (Spangdahlem),20,0,GERMANY,GERMANY
 9,2026-10-17,Buckeye Trail (Lore City),32,Tuscarawas Central Catholic (New Philadelphia),6,0,,
 9,2026-10-17,Chalker (Southington),14,St Mary Central Catholic (Sandusky),18,0,,
 9,2026-10-17,Thurgood Marshall (Dayton),0,Dunbar (Dayton),65,0,,
@@ -4754,6 +4759,9 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 10,2026-10-23,Tiospa Zina,40,Lower Brule,34,0,SD,SD
 10,2026-10-23,Cheyenne-Eagle Butte/Tiospaye Topa (co-op),18,Lakota Tech,52,0,SD,SD
 10,2026-10-23,Cabarrus (Cannon/Concord co-op),20,Rabun Gap - Nacoochee (Rabun Gap),52,0,NC,GA
+10,2026-10-23,"Yokota (Fussa, Tokyo)",14,"Zama (Sagamihara, Kanagawa)",0,0,JAPAN,JAPAN
+10,2026-10-23,Stuttgart (Böblingen),24,Ramstein (Ramstein-Miesenbach),0,0,GERMANY,GERMANY
+10,2026-10-23,Baumholder (Baumholder),38,Spangdahlem (Spangdahlem),6,0,GERMANY,GERMANY
 10,2026-10-24,Buchtel (Akron),6,East (Akron),26,0,,
 10,2026-10-24,Canton McKinley (Canton),0,Massillon Washington (Massillon),31,0,,
 10,2026-10-24,Youngstown (Youngstown),8,Garfield Heights (Garfield Heights),12,0,,
@@ -4784,6 +4792,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 10,2026-10-24,Christian Brothers Academy - Syracuse (Syracuse),27,St Joseph's Collegiate (Buffalo),10,0,NY,NY
 10,2026-10-24,Health Sciences (Buffalo),46,Niagara Falls (Niagara Falls),0,0,NY,NY
 10,2026-10-24,Kinnick (Yokosuka),27,Humphreys (Pyeongtaek),28,0,JAPAN,SOUTH KOREA
+10,2026-10-24,Rota (Cádiz),14,SHAPE (Mons),15,0,SPAIN,BELGIUM
 10,2026-10-25,Xaverian (Brooklyn),29,St Francis Prep (Fresh Meadows),21,0,NY,NY
 11,2026-10-30,Berea-Midpark (Berea),14,St Ignatius (Cleveland),49,0,,
 11,2026-10-30,Brunswick (Brunswick),28,Canton McKinley (Canton),62,0,,
@@ -5216,6 +5225,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 12,2026-11-07,St Francis Prep (Fresh Meadows),7,Kellenberg Memorial (Uniondale),23,0,NY,NY
 12,2026-11-07,Crossroads (Illinois) Crusaders (club) (Big Rock),44,Noblesville Lions (club) (Noblesville),7,1,IL,IN
 12,2026-11-07,Woodstown (Woodstown),0,Salem (Salem),36,0,NJ,NJ
+12,2026-11-07,"Ivanna Eudora Kean (Red Hook, St Thomas)",20,"Charlotte Amalie (Charlotte Amalie, St Thomas)",14,0,VI,VI
 12,2026-11-07,NFL Academy (Loughborough),56,Spanish National Team U19,9,0,UK,SPAIN
 12,2026-11-08,La Salle College (Wyndmoor),7,Saint Joseph's Prep (Philadelphia),17,1,PA,PA
 13,2026-11-13,Canton McKinley (Canton),13,Mentor (Mentor),16,0,,
@@ -5364,6 +5374,8 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-13,Watertown,21,Pierre T.F. Riggs,45,1,SD,SD
 13,2026-11-13,Langdon Area-Munich (co-op),20,Harvey/Wells County (co-op),44,1,ND,ND
 13,2026-11-13,LaMoure/Litchville-Marion (co-op),52,New Rockford-Sheyenne/Maddock (co-op),46,1,ND,ND
+13,2026-11-13,Simon Sanchez (Yigo),0,Southern (Santa Rita),21,1,GU,GU
+13,2026-11-13,"Charlotte Amalie (Charlotte Amalie, St Thomas)",20,"Ivanna Eudora Kean (Red Hook, St Thomas)",6,0,VI,VI
 13,2026-11-14,Clay-Battelle (Blacksville),6,Sherman (Seth),34,0,WV,WV
 13,2026-11-14,Webster County,36,East Hardy (Baker),50,0,WV,WV
 13,2026-11-14,Portage Central (Portage),20,East Kentwood,23,0,MI,MI
@@ -5395,6 +5407,7 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 13,2026-11-14,Burr & Burton Academy (Manchester),35,St Johnsbury Academy (St. Johnsbury),14,1,VT,VT
 13,2026-11-14,Fair Haven (Fair Haven),13,Colchester (Colchester),20,1,VT,VT
 13,2026-11-14,Sioux Falls Lincoln,26,Sioux Falls Jefferson,42,1,SD,SD
+13,2026-11-14,Tafuna (Tafuna),34,Fagaitua (Fagaitua),20,1,AS,AS
 13,2026-11-14,NFL Academy (Loughborough),77,Team Austria U19,17,0,UK,SPAIN
 13,2026-11-15,Saint Joseph's Prep (Philadelphia),10,Roman Catholic (Philadelphia),7,1,PA,PA
 14,2026-11-20,Mentor (Mentor),3,St Edward (Lakewood),45,1,,
@@ -5925,3 +5938,5 @@ week,date,away,away_score,home,home_score,neutral,away_state,home_state
 16,2026-12-18,Robinson (Robinson),0,Brock (Brock),41,1,TX,TX
 16,2026-12-18,Fort Bend Crawford (Rosharon),55,Mansfield Timberview (Arlington),54,1,TX,TX
 16,2026-12-19,Smithson Valley (Spring Branch),35,Lone Star (Frisco),56,1,TX,TX
+16,2026-12-19,Stephenville (Stephenville),38,Lindale (Lindale),0,1,TX,TX
+16,2026-12-19,Katy (Katy),7,Allen (Allen),42,1,TX,TX
